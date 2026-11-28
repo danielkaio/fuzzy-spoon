@@ -1,2 +1,5 @@
 .env
 node_modules/
+
+# Grafo do graphify: gerado localmente, não versionar.
+graphify-out/

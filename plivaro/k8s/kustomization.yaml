@@ -1,0 +1,19 @@
+# kubectl apply -k k8s/
+#
+# Antes, crie o Secret com as chaves (ver secret.example.yaml) e troque a
+# imagem abaixo pela do seu registry.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: plivaro
+
+resources:
+  - namespace.yaml
+  - deployment.yaml
+  - service.yaml
+  - ingress.yaml
+
+images:
+  - name: plivaro
+    newName: REGISTRY/plivaro # ex.: ghcr.io/seu-usuario/plivaro
+    newTag: "1.0.0"

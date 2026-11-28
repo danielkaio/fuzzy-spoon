@@ -1,0 +1,20 @@
+# Gerados localmente: a imagem instala e compila tudo do zero.
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# Segredos nunca vão para a imagem; no Kubernetes vêm de um Secret.
+.env*
+!.env.example
+
+# Não fazem parte do app.
+k8s
+Dockerfile
+.dockerignore
+.git
+.vercel
+npm-debug.log*
+README.md
+AGENTS.md

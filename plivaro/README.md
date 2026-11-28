@@ -40,3 +40,32 @@ e textos do site ficam em português.
 Aponte o **Root Directory** do projeto para `plivaro/` e cadastre as variáveis
 acima. Os endereços antigos `/index.html` e `/politica-privacidade-cookies.html`
 redirecionam para as novas rotas.
+
+## Docker e Kubernetes
+
+O `Dockerfile` gera uma imagem com o servidor standalone do Next (porta 3000,
+usuário sem root). `NEXT_PUBLIC_SITE_URL` entra no build; os segredos entram só
+na execução.
+
+```bash
+# dentro de plivaro/
+docker build -t REGISTRY/plivaro:1.0.0 \
+  --build-arg NEXT_PUBLIC_SITE_URL=https://plivaro.com \
+  --build-arg DEPLOYMENT_VERSION=1.0.0 .
+docker push REGISTRY/plivaro:1.0.0
+
+kubectl create namespace plivaro
+kubectl -n plivaro create secret generic plivaro-secrets \
+  --from-literal=RESEND_API_KEY=re_xxx \
+  --from-literal=EMAIL_TO=voce@plivaro.com.br \
+  --from-literal=EMAIL_CC=
+
+# ajuste a imagem em k8s/kustomization.yaml e o host em k8s/ingress.yaml
+kubectl apply -k k8s/
+```
+
+- `GET /api/health` responde às probes de liveness e readiness.
+- Use um `DEPLOYMENT_VERSION` diferente a cada versão: durante o rollout, o Next
+  recarrega a página em vez de pedir arquivos que a outra réplica não tem.
+- O limite de envios do formulário (5 a cada 10 min por IP) fica na memória de
+  cada pod. Com 2 réplicas, um IP consegue até o dobro.
