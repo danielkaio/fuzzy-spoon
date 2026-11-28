@@ -15,5 +15,8 @@ resources:
 
 images:
   - name: plivaro
-    newName: REGISTRY/plivaro # ex.: ghcr.io/seu-usuario/plivaro
+    # Imagem local no k3s, importada com:
+    #   docker save plivaro:1.0.0 | ssh root@SERVIDOR 'k3s ctr images import -'
+    # Com registry, troque por ex.: ghcr.io/seu-usuario/plivaro
+    newName: plivaro
     newTag: "1.0.0"

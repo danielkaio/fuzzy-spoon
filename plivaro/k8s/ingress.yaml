@@ -1,6 +1,6 @@
-# Pressupõe o ingress-nginx e um certificado no Secret `plivaro-tls`
-# (por exemplo, emitido pelo cert-manager). Ajuste o host e a classe ao
-# seu cluster.
+# Traefik, o controller que já vem no k3s. Ele não fica exposto: o nginx do
+# host recebe as portas 80/443, faz o HTTPS (certbot) e repassa para o
+# Traefik. Ver deploy/nginx/plivaro.com.conf.
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -8,13 +8,20 @@ metadata:
   labels:
     app: plivaro
 spec:
-  ingressClassName: nginx
-  tls:
-    - hosts:
-        - plivaro.com
-      secretName: plivaro-tls
+  ingressClassName: traefik
   rules:
     - host: plivaro.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: plivaro
+                port:
+                  name: http
+    # O nginx do host atende os dois nomes no mesmo bloco.
+    - host: www.plivaro.com
       http:
         paths:
           - path: /
