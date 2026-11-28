@@ -10,7 +10,9 @@ const nextConfig: NextConfig = {
   // Com várias réplicas, um rollout mistura versões por alguns segundos; com
   // o mesmo id em todas as réplicas de uma versão, o Next recarrega a página
   // em vez de pedir arquivos que a réplica nova não tem. Vem do build (Dockerfile).
-  deploymentId: process.env.DEPLOYMENT_VERSION || undefined,
+  // O Next só aceita letras, números, "-" e "_": "1.0.0" vira "1-0-0".
+  deploymentId:
+    process.env.DEPLOYMENT_VERSION?.replace(/[^a-zA-Z0-9_-]/g, "-") || undefined,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
