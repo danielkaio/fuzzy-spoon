@@ -2,15 +2,7 @@ import { Clock, Mail, MapPin } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "./Logo";
-import { serviceHref, services, site } from "@/lib/site";
-
-const navegacao = [
-  { href: "/#servicos", key: "servicos" },
-  { href: "/#como-funciona", key: "comoFunciona" },
-  { href: "/#depoimentos", key: "depoimentos" },
-  { href: "/#proposta", key: "faleConosco" },
-] as const;
-
+import { footerLinks, serviceHref, services, site } from "@/lib/site";
 
 export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
   const t = useTranslations("Footer");
@@ -34,7 +26,7 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
           </div>
 
           <FooterCol title={t("navTitle")}>
-            {navegacao.map((l) => (
+            {footerLinks.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="footer-link py-1">
                   {tNav(l.key)}
@@ -47,7 +39,7 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
             {services.map((s) => (
               <li key={s.key}>
                 <Link href={serviceHref(s)} className="footer-link py-1">
-                  {t(`servicos.${s.key}`)}
+                  {t(`services.${s.key}`)}
                 </Link>
               </li>
             ))}
@@ -78,7 +70,7 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-5 text-center text-[0.82rem] text-white/50 sm:flex-row sm:px-6 sm:text-left">
           <p>
-            {t.rich("copyright", { strong: negrito })}
+            {t.rich("copyright", { strong: bold })}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-2.5">
             <Link
@@ -103,7 +95,7 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
   );
 }
 
-const negrito = (chunks: React.ReactNode) => (
+const bold = (chunks: React.ReactNode) => (
   <strong className="text-white/75">{chunks}</strong>
 );
 

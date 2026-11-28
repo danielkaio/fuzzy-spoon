@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
+import { JsonLd } from "@/components/JsonLd";
 import { Process } from "@/components/Process";
 import { ProposalSection } from "@/components/ProposalSection";
 import { Services } from "@/components/Services";
@@ -38,10 +39,7 @@ export default async function Home() {
         <ProposalSection />
       </main>
       <Footer />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
     </>
   );
 }

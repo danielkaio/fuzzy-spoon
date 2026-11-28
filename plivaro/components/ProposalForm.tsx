@@ -5,60 +5,61 @@ import { CircleCheck, LoaderCircle, Send, TriangleAlert } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import {
-  CODIGOS_RESPOSTA,
-  PLANOS,
-  formatarTelefone,
-  validarProposta,
-  type CampoProposta,
-  type CodigoErro,
-  type CodigoResposta,
-  type ErrosProposta,
-} from "@/lib/proposta";
+  MAX_LENGTHS,
+  PLANS,
+  RESPONSE_CODES,
+  formatPhone,
+  validateProposal,
+  type ErrorCode,
+  type ProposalErrors,
+  type ProposalField,
+  type ResponseCode,
+} from "@/lib/proposal";
 
 type Status =
-  | { tipo: "ocioso" }
-  | { tipo: "enviando" }
-  | { tipo: "sucesso"; mensagem: string }
-  | { tipo: "erro"; mensagem: string };
+  | { kind: "idle" }
+  | { kind: "sending" }
+  | { kind: "success"; message: string }
+  | { kind: "error"; message: string };
 
 const inputBase =
   "w-full rounded-xl border-[1.5px] bg-white px-3.5 py-3 text-[0.95rem] text-fg outline-none transition placeholder:text-muted/70 focus:border-brand focus:ring-4 focus:ring-brand/10";
 
-function ehCodigoResposta(valor: unknown): valor is CodigoResposta {
-  return CODIGOS_RESPOSTA.includes(valor as CodigoResposta);
+function isResponseCode(value: unknown): value is ResponseCode {
+  return RESPONSE_CODES.includes(value as ResponseCode);
 }
 
 export function ProposalForm() {
   const t = useTranslations("Form");
   const locale = useLocale();
-  const [erros, setErros] = useState<ErrosProposta>({});
-  const [status, setStatus] = useState<Status>({ tipo: "ocioso" });
-  const [telefone, setTelefone] = useState("");
+  const [errors, setErrors] = useState<ProposalErrors>({});
+  const [status, setStatus] = useState<Status>({ kind: "idle" });
+  const [phone, setPhone] = useState("");
 
-  const enviando = status.tipo === "enviando";
+  const sending = status.kind === "sending";
   // A máscara (11) 99999-9999 só faz sentido para números brasileiros.
-  const mascararTelefone = locale === "pt-BR";
-  const erro = (codigo?: CodigoErro) => (codigo ? t(`erros.${codigo}`) : undefined);
+  const maskPhone = locale === "pt-BR";
+  const errorText = (code?: ErrorCode) => (code ? t(`errors.${code}`) : undefined);
 
-  function limparErro(campo: CampoProposta) {
-    if (erros[campo]) setErros((e) => ({ ...e, [campo]: undefined }));
+  function clearError(field: ProposalField) {
+    if (errors[field]) setErrors((e) => ({ ...e, [field]: undefined }));
   }
 
   async function onSubmit(event: React.SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    const entrada = Object.fromEntries(new FormData(form));
+    const input = Object.fromEntries(new FormData(form));
 
-    const resultado = validarProposta(entrada);
-    if (!resultado.ok) {
-      setErros(resultado.erros);
-      const primeiro = Object.keys(resultado.erros)[0];
-      form.querySelector<HTMLElement>(`[name="${primeiro}"]`)?.focus();
+    const result = validateProposal(input);
+    if (!result.ok) {
+      setErrors(result.errors);
+      const first = Object.keys(result.errors)[0];
+      form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
       return;
     }
 
-    setErros({});
-    setStatus({ tipo: "enviando" });
+    setErrors({});
+    setStatus({ kind: "sending" });
 
     try {
       const res = await fetch("/api/proposta", {
@@ -66,30 +67,30 @@ export function ProposalForm() {
         headers: { "Content-Type": "application/json" },
         // `website` é o campo isca anti-spam: humanos não o veem.
         body: JSON.stringify({
-          ...resultado.dados,
-          website: entrada.website,
-          idioma: locale,
+          ...result.data,
+          website: input.website,
+          locale,
         }),
       });
       const data = (await res.json().catch(() => ({}))) as {
         code?: unknown;
-        fields?: ErrosProposta;
+        fields?: ProposalErrors;
       };
-      const codigo = ehCodigoResposta(data.code) ? data.code : undefined;
+      const code = isResponseCode(data.code) ? data.code : undefined;
 
       if (res.ok) {
-        setStatus({ tipo: "sucesso", mensagem: t("status.sucesso") });
+        setStatus({ kind: "success", message: t("status.success") });
         form.reset();
-        setTelefone("");
+        setPhone("");
       } else {
-        if (data.fields) setErros(data.fields);
+        if (data.fields) setErrors(data.fields);
         setStatus({
-          tipo: "erro",
-          mensagem: t(`status.${codigo ?? "erroGenerico"}`),
+          kind: "error",
+          message: t(`status.${code ?? "genericError"}`),
         });
       }
     } catch {
-      setStatus({ tipo: "erro", mensagem: t("status.erroConexao") });
+      setStatus({ kind: "error", message: t("status.connectionError") });
     }
   }
 
@@ -101,32 +102,32 @@ export function ProposalForm() {
       className="reveal relative rounded-3xl border border-line bg-white p-6 shadow-[0_8px_40px_rgba(0,0,0,0.06)] sm:p-9"
     >
       <div className="grid gap-x-4 sm:grid-cols-2">
-        <Campo id="nome" label={t("nome.label")} obrigatorio erro={erro(erros.nome)}>
+        <Field id="name" label={t("name.label")} required error={errorText(errors.name)}>
           <input
-            id="nome"
-            name="nome"
+            id="name"
+            name="name"
             type="text"
             autoComplete="name"
-            placeholder={t("nome.placeholder")}
+            placeholder={t("name.placeholder")}
             required
-            maxLength={120}
-            onChange={() => limparErro("nome")}
-            {...ariaErro("nome", erros.nome)}
-            className={`${inputBase} ${borda(erros.nome)}`}
+            maxLength={MAX_LENGTHS.name}
+            onChange={() => clearError("name")}
+            {...ariaError("name", errors.name)}
+            className={`${inputBase} ${borderClass(errors.name)}`}
           />
-        </Campo>
-        <Campo id="empresa" label={t("empresa.label")}>
+        </Field>
+        <Field id="company" label={t("company.label")}>
           <input
-            id="empresa"
-            name="empresa"
+            id="company"
+            name="company"
             type="text"
             autoComplete="organization"
-            placeholder={t("empresa.placeholder")}
-            maxLength={120}
-            className={`${inputBase} ${borda()}`}
+            placeholder={t("company.placeholder")}
+            maxLength={MAX_LENGTHS.company}
+            className={`${inputBase} ${borderClass()}`}
           />
-        </Campo>
-        <Campo id="email" label={t("email.label")} obrigatorio erro={erro(erros.email)}>
+        </Field>
+        <Field id="email" label={t("email.label")} required error={errorText(errors.email)}>
           <input
             id="email"
             name="email"
@@ -135,63 +136,61 @@ export function ProposalForm() {
             inputMode="email"
             placeholder={t("email.placeholder")}
             required
-            maxLength={254}
-            onChange={() => limparErro("email")}
-            {...ariaErro("email", erros.email)}
-            className={`${inputBase} ${borda(erros.email)}`}
+            maxLength={MAX_LENGTHS.email}
+            onChange={() => clearError("email")}
+            {...ariaError("email", errors.email)}
+            className={`${inputBase} ${borderClass(errors.email)}`}
           />
-        </Campo>
-        <Campo id="telefone" label={t("telefone.label")}>
+        </Field>
+        <Field id="phone" label={t("phone.label")}>
           <input
-            id="telefone"
-            name="telefone"
+            id="phone"
+            name="phone"
             type="tel"
-            autoComplete={mascararTelefone ? "tel-national" : "tel"}
+            autoComplete={maskPhone ? "tel-national" : "tel"}
             inputMode="tel"
-            placeholder={t("telefone.placeholder")}
-            maxLength={30}
-            value={telefone}
+            placeholder={t("phone.placeholder")}
+            maxLength={MAX_LENGTHS.phone}
+            value={phone}
             onChange={(e) =>
-              setTelefone(
-                mascararTelefone ? formatarTelefone(e.target.value) : e.target.value,
-              )
+              setPhone(maskPhone ? formatPhone(e.target.value) : e.target.value)
             }
-            className={`${inputBase} ${borda()}`}
+            className={`${inputBase} ${borderClass()}`}
           />
-        </Campo>
+        </Field>
       </div>
 
-      <Campo id="plano" label={t("plano.label")} obrigatorio erro={erro(erros.plano)}>
+      <Field id="plan" label={t("plan.label")} required error={errorText(errors.plan)}>
         <select
-          id="plano"
-          name="plano"
+          id="plan"
+          name="plan"
           required
           defaultValue=""
-          onChange={() => limparErro("plano")}
-          {...ariaErro("plano", erros.plano)}
-          className={`${inputBase} ${borda(erros.plano)} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20fill='none'%20stroke='%235f6675'%20stroke-width='2'%3E%3Cpath%20d='m4%206%204%204%204-4'/%3E%3C/svg%3E")] bg-position-[right_1rem_center] bg-no-repeat pr-10`}
+          onChange={() => clearError("plan")}
+          {...ariaError("plan", errors.plan)}
+          className={`${inputBase} ${borderClass(errors.plan)} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20fill='none'%20stroke='%235f6675'%20stroke-width='2'%3E%3Cpath%20d='m4%206%204%204%204-4'/%3E%3C/svg%3E")] bg-position-[right_1rem_center] bg-no-repeat pr-10`}
         >
           <option value="" disabled>
-            {t("plano.placeholder")}
+            {t("plan.placeholder")}
           </option>
-          {PLANOS.map((p) => (
+          {PLANS.map((p) => (
             <option key={p.value} value={p.value}>
-              {t(`planos.${p.key}`)}
+              {t(`plans.${p.key}`)}
             </option>
           ))}
         </select>
-      </Campo>
+      </Field>
 
-      <Campo id="mensagem" label={t("mensagem.label")}>
+      <Field id="message" label={t("message.label")}>
         <textarea
-          id="mensagem"
-          name="mensagem"
+          id="message"
+          name="message"
           rows={4}
-          maxLength={2000}
-          placeholder={t("mensagem.placeholder")}
-          className={`${inputBase} ${borda()} min-h-28 resize-y`}
+          maxLength={MAX_LENGTHS.message}
+          placeholder={t("message.placeholder")}
+          className={`${inputBase} ${borderClass()} min-h-28 resize-y`}
         />
-      </Campo>
+      </Field>
 
       {/* Campo isca: escondido de pessoas, preenchido por robôs. */}
       <div aria-hidden className="absolute left-[-9999px] h-0 w-0 overflow-hidden">
@@ -201,62 +200,62 @@ export function ProposalForm() {
 
       <button
         type="submit"
-        disabled={enviando}
+        disabled={sending}
         className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-7 py-4 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-xl hover:shadow-brand/35 disabled:cursor-wait disabled:opacity-80 disabled:hover:translate-y-0"
       >
-        {enviando ? (
+        {sending ? (
           <>
             <LoaderCircle className="size-5 animate-spin" aria-hidden />
-            {t("enviando")}
+            {t("sending")}
           </>
         ) : (
           <>
             <Send className="size-4" aria-hidden />
-            {t("enviar")}
+            {t("submit")}
           </>
         )}
       </button>
 
       <div aria-live="polite" role="status">
-        {status.tipo === "sucesso" && (
+        {status.kind === "success" && (
           <p className="mt-4 flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-3.5 text-sm font-medium text-emerald-800">
             <CircleCheck className="size-5 shrink-0" aria-hidden />
-            {status.mensagem}
+            {status.message}
           </p>
         )}
-        {status.tipo === "erro" && (
+        {status.kind === "error" && (
           <p className="mt-4 flex items-center gap-2 rounded-xl border border-red-300 bg-red-50 px-4 py-3.5 text-sm font-medium text-red-800">
             <TriangleAlert className="size-5 shrink-0" aria-hidden />
-            {status.mensagem}
+            {status.message}
           </p>
         )}
       </div>
 
       <p className="mt-5 text-center text-xs text-muted">
-        {t.rich("privacidade", { link: linkPrivacidade })}
+        {t.rich("privacy", { link: privacyLink })}
       </p>
     </form>
   );
 }
 
-function Campo({
+function Field({
   id,
   label,
-  obrigatorio,
-  erro,
+  required,
+  error,
   children,
 }: Readonly<{
   id: string;
   label: string;
-  obrigatorio?: boolean;
-  erro?: string;
+  required?: boolean;
+  error?: string;
   children: React.ReactNode;
 }>) {
   return (
     <div className="mb-5 flex flex-col">
       <label htmlFor={id} className="mb-1.5 text-sm font-semibold text-fg">
         {label}
-        {obrigatorio && (
+        {required && (
           <span className="text-red-600" aria-hidden>
             {" "}
             *
@@ -264,27 +263,27 @@ function Campo({
         )}
       </label>
       {children}
-      {erro && (
-        <span id={`${id}-erro`} className="mt-1.5 text-[0.8rem] font-medium text-red-600">
-          {erro}
+      {error && (
+        <span id={`${id}-error`} className="mt-1.5 text-[0.8rem] font-medium text-red-600">
+          {error}
         </span>
       )}
     </div>
   );
 }
 
-function ariaErro(id: string, erro?: string) {
-  return erro
-    ? { "aria-invalid": true as const, "aria-describedby": `${id}-erro` }
+function ariaError(id: string, error?: string) {
+  return error
+    ? { "aria-invalid": true as const, "aria-describedby": `${id}-error` }
     : {};
 }
 
-function borda(erro?: string) {
-  return erro ? "border-red-400" : "border-line";
+function borderClass(error?: string) {
+  return error ? "border-red-400" : "border-line";
 }
 
 /** <link>…</link> do aviso de privacidade abaixo do botão de envio. */
-function linkPrivacidade(chunks: React.ReactNode) {
+function privacyLink(chunks: React.ReactNode) {
   return (
     <Link
       href="/politica-privacidade-cookies#privacidade"

@@ -22,12 +22,18 @@ npm run dev                  # http://localhost:3000
 
 ## Estrutura
 
-- `app/page.tsx` monta a página inicial a partir dos componentes em `components/`.
+- `app/[locale]/page.tsx` monta a página inicial a partir dos componentes em `components/`.
+- `app/[locale]/servicos/[slug]/page.tsx` é a página de cada serviço; as seções ficam em `components/service/`.
+- `app/[locale]/politica-privacidade-cookies/` é a página de privacidade e cookies.
 - `app/api/proposta/route.ts` valida o formulário e envia o e-mail pelo Resend.
-- `app/politica-privacidade-cookies/` é a página de privacidade e cookies.
-- `lib/site.ts` concentra textos, serviços, etapas e contatos.
-- `lib/proposta.ts` tem os planos e a validação usada no navegador e no servidor.
-- `app/sitemap.ts`, `app/robots.ts` e `app/opengraph-image.tsx` cuidam do SEO.
+- `messages/<idioma>.json` tem todos os textos do site (pt-BR e en).
+- `lib/site.ts` concentra os dados que não mudam com o idioma: serviços, etapas, links e contatos.
+- `lib/proposal.ts` tem os planos e a validação usada no navegador e no servidor.
+- `components/styles.ts` reúne as combinações de classes repetidas (botões, cards, ícones).
+- `app/sitemap.ts`, `app/robots.ts` e `app/[locale]/opengraph-image.tsx` cuidam do SEO.
+
+Nomes no código e chaves de tradução ficam em inglês; URLs, âncoras (`#proposta`)
+e textos do site ficam em português.
 
 ## Deploy na Vercel
 

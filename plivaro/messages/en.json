@@ -19,11 +19,11 @@
     "ariaLabel": "Versão em português"
   },
   "Nav": {
-    "servicos": "Services",
-    "comoFunciona": "How it works",
-    "depoimentos": "Testimonials",
-    "especialista": "Talk to an expert",
-    "faleConosco": "Contact us"
+    "services": "Services",
+    "howItWorks": "How it works",
+    "testimonials": "Testimonials",
+    "talkToExpert": "Talk to an expert",
+    "contactUs": "Contact us"
   },
   "Header": {
     "mainNav": "Main",
@@ -35,24 +35,24 @@
   },
   "Hero": {
     "badge": "Ready in up to 5 business days",
-    "title": "Landing pages that <br></br><destaque>turn visitors</destaque><br></br> into real customers.",
+    "title": "Landing pages that <br></br><highlight>turn visitors</highlight><br></br> into real customers.",
     "subtitle": "We build high-performance microsites and landing pages with API integrations, automation and proposal delivery — ready in up to 5 business days.",
     "ctaPrimary": "Request a free proposal",
     "ctaSecondary": "See how it works",
-    "garantias": {
-      "contrato": "No long-term contract",
-      "entrega": "Delivered in 5 days",
-      "suporte": "Support included"
+    "guarantees": {
+      "contract": "No long-term contract",
+      "delivery": "Delivered in 5 days",
+      "support": "Support included"
     },
     "mockup": {
       "url": "plivaro/my-company",
-      "aprovada": "✅ Proposal approved!",
-      "emailEnviado": "Email sent!",
-      "conversao": "+320% conversion",
+      "approved": "✅ Proposal approved!",
+      "emailSent": "Email sent!",
+      "conversion": "+320% conversion",
       "stats": {
-        "aprovacao": "Approval",
-        "entrega": "Delivery",
-        "suporte": "Support"
+        "approval": "Approval",
+        "delivery": "Delivery",
+        "support": "Support"
       }
     }
   },
@@ -61,37 +61,37 @@
     "title": "Complete digital solutions",
     "description": "From building the page to integrating it with your systems — all in one place.",
     "learnMore": "Learn more",
-    "learnMoreAria": "Learn more about {servico}",
+    "learnMoreAria": "Learn more about {service}",
     "items": {
       "landingPage": {
         "title": "Landing Page",
         "description": "A sales page optimized for conversion, with professional design, persuasive copy and lightning-fast loading.",
-        "lista": ["Responsive (mobile first)", "On-page SEO", "Tracking pixel"]
+        "features": ["Responsive (mobile first)", "On-page SEO", "Tracking pixel"]
       },
       "hotsite": {
         "title": "Microsite",
         "description": "A campaign or launch page with a countdown, sign-ups and automatic notifications.",
-        "lista": ["Dynamic countdown", "Waiting list", "Automatic email"]
+        "features": ["Dynamic countdown", "Waiting list", "Automatic email"]
       },
       "apis": {
         "title": "API Integration",
         "description": "We connect your page to CRMs, ERPs, WhatsApp Business, Stripe, PagSeguro, Hotmart and much more.",
-        "lista": ["Custom webhook", "RD Station / HubSpot", "Online payments"]
+        "features": ["Custom webhook", "RD Station / HubSpot", "Online payments"]
       },
-      "proposta": {
+      "proposal": {
         "title": "Proposal Delivery",
         "description": "A smart form that captures the lead and automatically emails a formatted proposal within seconds.",
-        "lista": ["Transactional email", "Instant notification", "Built-in anti-spam"]
+        "features": ["Transactional email", "Instant notification", "Built-in anti-spam"]
       },
       "analytics": {
         "title": "Analytics & Tracking",
         "description": "Setup of GA4, Meta Pixel, GTM and heatmaps so you know exactly where your leads come from.",
-        "lista": ["Google Analytics 4", "Meta Pixel + CAPI", "Heatmap / Hotjar"]
+        "features": ["Google Analytics 4", "Meta Pixel + CAPI", "Heatmap / Hotjar"]
       },
-      "hospedagem": {
+      "hosting": {
         "title": "Hosting & Deployment",
         "description": "We publish your page on your own domain with HTTPS, a global CDN and 99.9% uptime.",
-        "lista": ["Free SSL", "Global CDN", "Deploy in minutes"]
+        "features": ["Free SSL", "Global CDN", "Deploy in minutes"]
       }
     }
   },
@@ -101,7 +101,7 @@
     "description": "From briefing to launch in 5 simple steps.",
     "cta": "Start with step 1",
     "steps": {
-      "solicite": {
+      "request": {
         "title": "Request your proposal",
         "description": "Fill out the form below. Within 2 hours you get a proposal with pricing and a timeline."
       },
@@ -109,15 +109,15 @@
         "title": "Briefing & approval",
         "description": "Our team gets in touch, learns about your business and sends the full briefing for approval."
       },
-      "desenvolvimento": {
+      "development": {
         "title": "Development",
         "description": "We create the design, code and integrations. You follow the progress in real time."
       },
-      "revisao": {
+      "review": {
         "title": "Review & tweaks",
         "description": "Unlimited review rounds. You approve every detail before launch."
       },
-      "publicacao": {
+      "launch": {
         "title": "Launch & support",
         "description": "Your page goes live. Technical support included for 30 days after delivery."
       }
@@ -137,23 +137,23 @@
   },
   "Proposal": {
     "eyebrow": "Let’s get started",
-    "title": "Request your proposal <destaque>for free</destaque>",
+    "title": "Request your proposal <highlight>for free</highlight>",
     "description": "Fill out the form and within 2 hours get a tailored proposal with pricing, timeline and full scope.",
-    "confianca": {
-      "seguranca": "Your data is safe",
-      "resposta": "Reply within 2 hours",
-      "compromisso": "No-obligation proposal",
-      "atendimento": "Real people, real support"
+    "trust": {
+      "security": "Your data is safe",
+      "answer": "Reply within 2 hours",
+      "noCommitment": "No-obligation proposal",
+      "humanSupport": "Real people, real support"
     },
     "emailPrompt": "Prefer to reach us by email?"
   },
   "Form": {
     "ariaLabel": "Request a proposal",
-    "nome": {
+    "name": {
       "label": "Full name",
       "placeholder": "Your name"
     },
-    "empresa": {
+    "company": {
       "label": "Company",
       "placeholder": "Company name"
     },
@@ -161,42 +161,42 @@
       "label": "Email",
       "placeholder": "you@email.com"
     },
-    "telefone": {
+    "phone": {
       "label": "Phone / WhatsApp",
       "placeholder": "+1 555 123 4567"
     },
-    "plano": {
+    "plan": {
       "label": "Plan of interest",
       "placeholder": "Select a plan"
     },
-    "mensagem": {
+    "message": {
       "label": "Tell us briefly about your project",
       "placeholder": "E.g.: I want a landing page for my online course with payment integration..."
     },
-    "planos": {
+    "plans": {
       "starter": "Starter — Landing Page (from R$ 497)",
       "pro": "Pro — Microsite + Integrations (from R$ 997)",
       "enterprise": "Enterprise — Custom project",
-      "naoSei": "Not sure yet — I’d like a recommendation"
+      "undecided": "Not sure yet — I’d like a recommendation"
     },
     "honeypot": "Do not fill out this field",
-    "enviando": "Sending...",
-    "enviar": "Send request",
-    "privacidade": "By submitting, you agree to our <link>Privacy Policy</link>.",
-    "erros": {
-      "nomeCurto": "Please enter your name.",
-      "emailInvalido": "Please enter a valid email.",
-      "planoInvalido": "Please select a plan."
+    "sending": "Sending...",
+    "submit": "Send request",
+    "privacy": "By submitting, you agree to our <link>Privacy Policy</link>.",
+    "errors": {
+      "nameTooShort": "Please enter your name.",
+      "invalidEmail": "Please enter a valid email.",
+      "invalidPlan": "Please select a plan."
     },
     "status": {
-      "sucesso": "Request sent successfully! We’ll get back to you within 2 business hours.",
-      "requisicaoInvalida": "Invalid request.",
-      "limiteExcedido": "Too many attempts. Please wait a few minutes and try again.",
-      "camposInvalidos": "Please review the highlighted fields.",
-      "envioIndisponivel": "Sending is unavailable right now. Please email us instead.",
-      "falhaEnvio": "We couldn’t send it right now. Please try again in a moment.",
-      "erroGenerico": "We couldn’t send it. Please try again.",
-      "erroConexao": "Connection error. Check your internet and try again."
+      "success": "Request sent successfully! We’ll get back to you within 2 business hours.",
+      "invalidRequest": "Invalid request.",
+      "rateLimited": "Too many attempts. Please wait a few minutes and try again.",
+      "invalidFields": "Please review the highlighted fields.",
+      "sendingUnavailable": "Sending is unavailable right now. Please email us instead.",
+      "sendFailed": "We couldn’t send it right now. Please try again in a moment.",
+      "genericError": "We couldn’t send it. Please try again.",
+      "connectionError": "Connection error. Check your internet and try again."
     }
   },
   "ServicePage": {
@@ -207,30 +207,30 @@
     },
     "ctaPrimary": "Request a free proposal",
     "ctaSecondary": "See all services",
-    "destaquesTitulo": "Highlights",
-    "garantiasTitulo": "In every project",
-    "garantias": [
+    "highlightsTitle": "Highlights",
+    "guaranteesTitle": "In every project",
+    "guarantees": [
       "Proposal within 2 hours",
       "Unlimited reviews before launch",
       "Technical support for 30 days after delivery"
     ],
-    "inclusoLabel": "What’s included",
-    "inclusoTitle": "Everything you get",
-    "beneficiosLabel": "Why hire us",
-    "beneficiosTitle": "What changes for your business",
-    "idealTitulo": "Ideal for",
+    "includedLabel": "What’s included",
+    "includedTitle": "Everything you get",
+    "benefitsLabel": "Why hire us",
+    "benefitsTitle": "What changes for your business",
+    "idealForTitle": "Ideal for",
     "faqLabel": "Questions",
     "faqTitle": "Frequently asked questions",
-    "outrosLabel": "Other services",
-    "outrosTitle": "Combine with other solutions",
-    "outrosDescription": "Our services work together: build the package that makes sense for your project.",
+    "othersLabel": "Other services",
+    "othersTitle": "Combine with other solutions",
+    "othersDescription": "Our services work together: build the package that makes sense for your project.",
     "items": {
       "landingPage": {
         "metaTitle": "High-Converting Landing Page Design",
         "metaDescription": "Landing pages with professional design, persuasive copy, on-page SEO and lightning-fast loading. Ready in up to 5 business days. Request your free proposal.",
-        "headline": "Landing pages built to <destaque>sell</destaque>",
+        "headline": "Landing pages built to <highlight>sell</highlight>",
         "intro": "A single page focused on one goal: turning visitors into leads or customers. We handle the design, copy, speed and tracking — you handle the sales.",
-        "incluso": [
+        "included": [
           "Custom design aligned with your brand",
           "Responsive, mobile-first layout",
           "Conversion-focused copy structure",
@@ -240,30 +240,30 @@
           "Image optimization and fast loading",
           "WhatsApp button and social media links"
         ],
-        "beneficios": [
-          { "titulo": "More conversions", "texto": "Every section has a job: attract, persuade and drive the click. No distractions pulling visitors off track." },
-          { "titulo": "Fast loading", "texto": "A lightweight, optimized page that opens fast even on mobile connections — so your ad budget isn’t wasted." },
-          { "titulo": "Measured results", "texto": "Tracking set up from day one, so you know how many visitors became leads." }
+        "benefits": [
+          { "title": "More conversions", "text": "Every section has a job: attract, persuade and drive the click. No distractions pulling visitors off track." },
+          { "title": "Fast loading", "text": "A lightweight, optimized page that opens fast even on mobile connections — so your ad budget isn’t wasted." },
+          { "title": "Measured results", "text": "Tracking set up from day one, so you know how many visitors became leads." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Product and online course launches",
           "Google Ads and Meta Ads campaigns",
           "Lead generation for service providers",
           "Quickly validating a business idea"
         ],
         "faq": [
-          { "pergunta": "How long does a landing page take?", "resposta": "Up to 5 business days after the briefing is approved, for most projects. Pages with more complex integrations may take a little longer — the exact timeline is in the proposal." },
-          { "pergunta": "How much does a landing page cost?", "resposta": "The Starter plan starts at R$ 497. The final price depends on the number of sections, the content and the integrations; you get a detailed proposal within 2 hours." },
-          { "pergunta": "Do I need to provide the copy and images?", "resposta": "Not necessarily. We can write the copy from the briefing and use licensed stock images. If you already have material, even better." },
-          { "pergunta": "Can I request changes after it’s done?", "resposta": "Yes. Reviews are unlimited until you approve the launch, and technical support continues for 30 days after delivery." }
+          { "question": "How long does a landing page take?", "answer": "Up to 5 business days after the briefing is approved, for most projects. Pages with more complex integrations may take a little longer — the exact timeline is in the proposal." },
+          { "question": "How much does a landing page cost?", "answer": "The Starter plan starts at R$ 497. The final price depends on the number of sections, the content and the integrations; you get a detailed proposal within 2 hours." },
+          { "question": "Do I need to provide the copy and images?", "answer": "Not necessarily. We can write the copy from the briefing and use licensed stock images. If you already have material, even better." },
+          { "question": "Can I request changes after it’s done?", "answer": "Yes. Reviews are unlimited until you approve the launch, and technical support continues for 30 days after delivery." }
         ]
       },
       "hotsite": {
         "metaTitle": "Microsites for Campaigns, Events and Launches",
         "metaDescription": "Microsites with countdowns, sign-ups, waiting lists and automatic emails for campaigns, events and launches. Request your free proposal.",
-        "headline": "Microsites that make your launch <destaque>happen</destaque>",
+        "headline": "Microsites that make your launch <highlight>happen</highlight>",
         "intro": "A campaign page with a set date: countdown, sign-ups, waiting list and automatic notifications to keep your audience engaged until the big day.",
-        "incluso": [
+        "included": [
           "Themed design for the campaign or event",
           "Dynamic countdown",
           "Sign-up form or waiting list",
@@ -273,30 +273,30 @@
           "Tracking of sign-ups and traffic sources",
           "Custom thank-you page"
         ],
-        "beneficios": [
-          { "titulo": "Sense of urgency", "texto": "The countdown and limited spots encourage visitors to sign up now, not later." },
-          { "titulo": "A warmed-up audience", "texto": "Everyone who joins the list gets an instant confirmation and arrives at launch already interested." },
-          { "titulo": "Campaign under control", "texto": "Follow sign-ups and traffic sources in real time to fine-tune your promotion." }
+        "benefits": [
+          { "title": "Sense of urgency", "text": "The countdown and limited spots encourage visitors to sign up now, not later." },
+          { "title": "A warmed-up audience", "text": "Everyone who joins the list gets an instant confirmation and arrives at launch already interested." },
+          { "title": "Campaign under control", "text": "Follow sign-ups and traffic sources in real time to fine-tune your promotion." }
         ],
-        "idealPara": [
+        "idealFor": [
           "In-person and online events",
           "Digital product launches",
           "Seasonal campaigns and promotions",
           "Pre-sales and product waiting lists"
         ],
         "faq": [
-          { "pergunta": "What’s the difference between a microsite and a landing page?", "resposta": "A landing page focuses on an ongoing conversion. A microsite is built for a campaign with a set date and usually has more content: schedule, countdown, sign-ups and automatic communication." },
-          { "pergunta": "Does the microsite stay online after the event?", "resposta": "Yes, if you want. We can turn it into a recordings page, a next-edition page, or redirect it to another address." },
-          { "pergunta": "How much does a microsite cost?", "resposta": "The Pro plan, with a microsite and integrations, starts at R$ 997. The final price depends on scope and is detailed in the proposal." },
-          { "pergunta": "Can I export the list of sign-ups?", "resposta": "Yes. Sign-ups can go straight to your email marketing tool or CRM, or be exported as a spreadsheet." }
+          { "question": "What’s the difference between a microsite and a landing page?", "answer": "A landing page focuses on an ongoing conversion. A microsite is built for a campaign with a set date and usually has more content: schedule, countdown, sign-ups and automatic communication." },
+          { "question": "Does the microsite stay online after the event?", "answer": "Yes, if you want. We can turn it into a recordings page, a next-edition page, or redirect it to another address." },
+          { "question": "How much does a microsite cost?", "answer": "The Pro plan, with a microsite and integrations, starts at R$ 997. The final price depends on scope and is detailed in the proposal." },
+          { "question": "Can I export the list of sign-ups?", "answer": "Yes. Sign-ups can go straight to your email marketing tool or CRM, or be exported as a spreadsheet." }
         ]
       },
       "apis": {
         "metaTitle": "API, CRM and Payment Integrations",
         "metaDescription": "We connect your page to CRMs, ERPs, WhatsApp Business, Stripe, PagSeguro, Hotmart, RD Station, HubSpot and custom webhooks. Request your proposal.",
-        "headline": "Your page <destaque>connected</destaque> to your systems",
+        "headline": "Your page <highlight>connected</highlight> to your systems",
         "intro": "Leads, orders and payments shouldn’t be copied by hand. We integrate your page with the tools you already use so data reaches the right place on its own.",
-        "incluso": [
+        "included": [
           "Mapping of the data and integration flow",
           "Lead delivery to RD Station, HubSpot and other CRMs",
           "Online payments with Stripe, PagSeguro or Hotmart",
@@ -306,30 +306,30 @@
           "Error handling and automatic retries",
           "Documentation of everything integrated"
         ],
-        "beneficios": [
-          { "titulo": "Less manual work", "texto": "Data flows automatically from the page to your CRM, ERP or spreadsheet — no copy and paste." },
-          { "titulo": "Faster response", "texto": "Your sales team gets the lead instantly and can reach out while interest is high." },
-          { "titulo": "Reliable data", "texto": "Validation and error handling prevent leads from getting lost or duplicated along the way." }
+        "benefits": [
+          { "title": "Less manual work", "text": "Data flows automatically from the page to your CRM, ERP or spreadsheet — no copy and paste." },
+          { "title": "Faster response", "text": "Your sales team gets the lead instantly and can reach out while interest is high." },
+          { "title": "Reliable data", "text": "Validation and error handling prevent leads from getting lost or duplicated along the way." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Companies that use a CRM in their sales process",
           "Online sales with checkout on the page itself",
           "Teams that support customers on WhatsApp",
           "Businesses with in-house systems or an ERP"
         ],
         "faq": [
-          { "pergunta": "Do you integrate with any system?", "resposta": "With any system that offers an API or webhook. The most common are RD Station, HubSpot, Stripe, PagSeguro, Hotmart and WhatsApp Business; for others, we review the documentation during the briefing." },
-          { "pergunta": "Can you integrate a page that already exists?", "resposta": "Yes. We review your current page and tell you in the proposal whether the integration can be done there or whether rebuilding it is worthwhile." },
-          { "pergunta": "Is my customers’ data safe?", "resposta": "Integrations use encrypted connections (HTTPS) and access keys stay on the server, never exposed in the browser." },
-          { "pergunta": "What if the integration stops working?", "resposta": "We set up error handling and alerts. During the 30 days of support, we fix any failure at no extra cost." }
+          { "question": "Do you integrate with any system?", "answer": "With any system that offers an API or webhook. The most common are RD Station, HubSpot, Stripe, PagSeguro, Hotmart and WhatsApp Business; for others, we review the documentation during the briefing." },
+          { "question": "Can you integrate a page that already exists?", "answer": "Yes. We review your current page and tell you in the proposal whether the integration can be done there or whether rebuilding it is worthwhile." },
+          { "question": "Is my customers’ data safe?", "answer": "Integrations use encrypted connections (HTTPS) and access keys stay on the server, never exposed in the browser." },
+          { "question": "What if the integration stops working?", "answer": "We set up error handling and alerts. During the 30 days of support, we fix any failure at no extra cost." }
         ]
       },
-      "proposta": {
+      "proposal": {
         "metaTitle": "Forms with Automatic Proposal Delivery by Email",
         "metaDescription": "A smart form that captures the lead and emails a formatted proposal within seconds, with instant notification and anti-spam. Request your proposal.",
-        "headline": "Proposals sent in <destaque>seconds</destaque>, not days",
+        "headline": "Proposals sent in <highlight>seconds</highlight>, not days",
         "intro": "Your customer fills out the form and gets a formatted proposal by email right away. You’re notified instantly and can focus on closing the deal.",
-        "incluso": [
+        "included": [
           "Smart form with field validation",
           "Branded proposal email template",
           "Transactional email with strong deliverability",
@@ -339,30 +339,30 @@
           "Lead delivery to a CRM or spreadsheet (optional)",
           "Delivery tests on the major email providers"
         ],
-        "beneficios": [
-          { "titulo": "Instant response", "texto": "Customers get an answer while they’re still thinking about your company — not days later." },
-          { "titulo": "Professional standard", "texto": "Every proposal goes out with the same look, the same information and no typos." },
-          { "titulo": "Less spam, more real leads", "texto": "Invisible filters block bots without putting obstacles in front of real customers." }
+        "benefits": [
+          { "title": "Instant response", "text": "Customers get an answer while they’re still thinking about your company — not days later." },
+          { "title": "Professional standard", "text": "Every proposal goes out with the same look, the same information and no typos." },
+          { "title": "Less spam, more real leads", "text": "Invisible filters block bots without putting obstacles in front of real customers." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Service providers who quote often",
           "Agencies and consultancies",
           "Companies with a plan or package price list",
           "Sales teams that want to respond faster"
         ],
         "faq": [
-          { "pergunta": "Can the proposal show different prices based on the customer’s choice?", "resposta": "Yes. The proposal can change based on the plan, quantity or other options selected in the form." },
-          { "pergunta": "Will the emails land in spam?", "resposta": "We use a transactional email service and set up your domain’s authentication (SPF, DKIM and DMARC) to maximize inbox delivery." },
-          { "pergunta": "Can I use the form on my current page?", "resposta": "Yes. The form can be added to a new page or adapted to the site you already have." },
-          { "pergunta": "Who gets notified about a new lead?", "resposta": "Whoever you choose: one or more emails on your team, and optionally your CRM." }
+          { "question": "Can the proposal show different prices based on the customer’s choice?", "answer": "Yes. The proposal can change based on the plan, quantity or other options selected in the form." },
+          { "question": "Will the emails land in spam?", "answer": "We use a transactional email service and set up your domain’s authentication (SPF, DKIM and DMARC) to maximize inbox delivery." },
+          { "question": "Can I use the form on my current page?", "answer": "Yes. The form can be added to a new page or adapted to the site you already have." },
+          { "question": "Who gets notified about a new lead?", "answer": "Whoever you choose: one or more emails on your team, and optionally your CRM." }
         ]
       },
       "analytics": {
         "metaTitle": "Analytics and Tracking: GA4, Meta Pixel, GTM and Heatmaps",
         "metaDescription": "Setup and configuration of Google Analytics 4, Meta Pixel with the Conversions API, Google Tag Manager and heatmaps so you know where your leads come from.",
-        "headline": "Know exactly <destaque>where</destaque> your customers come from",
+        "headline": "Know exactly <highlight>where</highlight> your customers come from",
         "intro": "We install and configure your measurement tools so every lead, click and sale is recorded — and you invest more in what works.",
-        "incluso": [
+        "included": [
           "Google Analytics 4 with conversion events",
           "Organized, documented Google Tag Manager",
           "Meta Pixel with the Conversions API (CAPI)",
@@ -372,30 +372,30 @@
           "Testing and validation of every event",
           "Guidance on reading the key reports"
         ],
-        "beneficios": [
-          { "titulo": "Investment with direction", "texto": "Find out which campaigns and channels bring customers, and cut what only burns budget." },
-          { "titulo": "More efficient ads", "texto": "With well-measured conversions, Google’s and Meta’s algorithms optimize your campaigns better." },
-          { "titulo": "Understand behavior", "texto": "Heatmaps show where visitors click, how far they scroll and where they give up." }
+        "benefits": [
+          { "title": "Investment with direction", "text": "Find out which campaigns and channels bring customers, and cut what only burns budget." },
+          { "title": "More efficient ads", "text": "With well-measured conversions, Google’s and Meta’s algorithms optimize your campaigns better." },
+          { "title": "Understand behavior", "text": "Heatmaps show where visitors click, how far they scroll and where they give up." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Anyone investing in paid traffic",
           "Pages that get visits but convert poorly",
           "Companies that never set up measurement",
           "Migrating to Google Analytics 4"
         ],
         "faq": [
-          { "pergunta": "Can you set up tracking on an existing site?", "resposta": "Yes. We can install and organize measurement on pages built by us or by others, as long as we have access to add the scripts." },
-          { "pergunta": "Why use Meta’s Conversions API?", "resposta": "It sends events from the server as well as the browser. That reduces losses from blockers and privacy restrictions and improves ad optimization." },
-          { "pergunta": "Does the tracking comply with privacy laws (LGPD)?", "resposta": "We configure measurement according to your site’s privacy policy and can add a cookie notice to record visitor consent." },
-          { "pergunta": "Do I keep access to the accounts?", "resposta": "Yes. The Analytics, Tag Manager and Pixel accounts are in your name; we only get access to configure them." }
+          { "question": "Can you set up tracking on an existing site?", "answer": "Yes. We can install and organize measurement on pages built by us or by others, as long as we have access to add the scripts." },
+          { "question": "Why use Meta’s Conversions API?", "answer": "It sends events from the server as well as the browser. That reduces losses from blockers and privacy restrictions and improves ad optimization." },
+          { "question": "Does the tracking comply with privacy laws (LGPD)?", "answer": "We configure measurement according to your site’s privacy policy and can add a cookie notice to record visitor consent." },
+          { "question": "Do I keep access to the accounts?", "answer": "Yes. The Analytics, Tag Manager and Pixel accounts are in your name; we only get access to configure them." }
         ]
       },
-      "hospedagem": {
+      "hosting": {
         "metaTitle": "Hosting and Deployment with HTTPS, Global CDN and Your Own Domain",
         "metaDescription": "We publish your page on your own domain with free SSL, a global CDN, 99.9% uptime and deploys in minutes. Request your free proposal.",
-        "headline": "Your page live, <destaque>fast and secure</destaque>",
+        "headline": "Your page live, <highlight>fast and secure</highlight>",
         "intro": "We take care of every technical part of going live: domain, security certificate, CDN and monitoring. Your page loads fast anywhere and stays available 24 hours a day.",
-        "incluso": [
+        "included": [
           "Custom domain and DNS setup",
           "Free SSL certificate (HTTPS) with automatic renewal",
           "Global CDN for fast loading",
@@ -405,22 +405,22 @@
           "Sitemap and robots.txt set up",
           "Availability monitoring"
         ],
-        "beneficios": [
-          { "titulo": "Speed everywhere", "texto": "The CDN serves your page from the server closest to each visitor, in Brazil or abroad." },
-          { "titulo": "Security and trust", "texto": "HTTPS on every page: browsers show the padlock and Google favors secure sites." },
-          { "titulo": "No headaches", "texto": "No complicated hosting panels. You ask for a change and it goes live in minutes." }
+        "benefits": [
+          { "title": "Speed everywhere", "text": "The CDN serves your page from the server closest to each visitor, in Brazil or abroad." },
+          { "title": "Security and trust", "text": "HTTPS on every page: browsers show the padlock and Google favors secure sites." },
+          { "title": "No headaches", "text": "No complicated hosting panels. You ask for a change and it goes live in minutes." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Anyone without a domain or hosting yet",
           "Slow pages on shared hosting",
           "Migrating old sites without losing links",
           "Campaigns with traffic spikes"
         ],
         "faq": [
-          { "pergunta": "Do I need to already have a domain?", "resposta": "No. We help you register a domain in your name. If you already have one, we just point it to the new page." },
-          { "pergunta": "Will I lose Google rankings when migrating?", "resposta": "We set up redirects from the old addresses to the new ones, which preserves your links and the relevance you’ve already earned." },
-          { "pergunta": "Can the page handle a lot of simultaneous visits?", "resposta": "Yes. The CDN spreads the load and absorbs traffic spikes, like those from a campaign or launch." },
-          { "pergunta": "How do I update the page later?", "resposta": "Send us the change and we publish it in minutes. During the 30 days of support, technical tweaks are included." }
+          { "question": "Do I need to already have a domain?", "answer": "No. We help you register a domain in your name. If you already have one, we just point it to the new page." },
+          { "question": "Will I lose Google rankings when migrating?", "answer": "We set up redirects from the old addresses to the new ones, which preserves your links and the relevance you’ve already earned." },
+          { "question": "Can the page handle a lot of simultaneous visits?", "answer": "Yes. The CDN spreads the load and absorbs traffic spikes, like those from a campaign or launch." },
+          { "question": "How do I update the page later?", "answer": "Send us the change and we publish it in minutes. During the 30 days of support, technical tweaks are included." }
         ]
       }
     }
@@ -430,13 +430,13 @@
     "navTitle": "Navigation",
     "servicesTitle": "Services",
     "contactTitle": "Contact",
-    "servicos": {
+    "services": {
       "landingPage": "Landing Page",
       "hotsite": "Event Microsite",
       "apis": "API Integration",
-      "proposta": "Proposal Delivery",
+      "proposal": "Proposal Delivery",
       "analytics": "Analytics & Tracking",
-      "hospedagem": "Hosting & Deployment"
+      "hosting": "Hosting & Deployment"
     },
     "copyright": "© 2026 <strong>Plivaro</strong>. All rights reserved.",
     "privacy": "Privacy Policy",
@@ -444,10 +444,10 @@
   },
   "OpenGraph": {
     "alt": "Plivaro — Landing pages that turn visitors into real customers",
-    "tituloInicio": "Landing pages that",
-    "tituloDestaque": "turn visitors",
-    "tituloFim": "into real customers.",
-    "subtitulo": "Microsites, integrations and automation · ready in up to 5 business days"
+    "titleStart": "Landing pages that",
+    "titleHighlight": "turn visitors",
+    "titleEnd": "into real customers.",
+    "subtitle": "Microsites, integrations and automation · ready in up to 5 business days"
   },
   "Privacy": {
     "metaTitle": "Privacy and Cookie Policy",
@@ -460,10 +460,10 @@
     "back": "Back to the home page",
     "tocTitle": "On this page",
     "toc": {
-      "privacidade": "Privacy Policy",
+      "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
-      "direitos": "Your rights",
-      "contato": "Contact"
+      "rights": "Your rights",
+      "contact": "Contact"
     },
     "summaryTitle": "Quick summary",
     "summary": [
@@ -472,55 +472,55 @@
       "You can control cookies in your browser.",
       "Requests and questions can be sent by email."
     ],
-    "privacidade": {
-      "titulo": "1. Privacy Policy",
+    "privacy": {
+      "title": "1. Privacy Policy",
       "p1": "Plivaro respects your privacy and processes personal data only for legitimate, disclosed purposes that are compatible with your relationship with us.",
-      "destaque": "When you fill out the proposal form or contact us, we use the information to respond to your request, prepare the commercial proposal and continue assisting you.",
-      "coletaTitulo": "Data we may collect",
-      "coleta": [
+      "highlight": "When you fill out the proposal form or contact us, we use the information to respond to your request, prepare the commercial proposal and continue assisting you.",
+      "collectionTitle": "Data we may collect",
+      "collection": [
         "Name, company, email, phone number and message submitted through the site’s forms.",
         "Browsing data, such as IP address, browser, pages visited, visit duration and traffic source.",
         "Cookie identifiers and measurement events, when enabled in your browser."
       ],
-      "usoTitulo": "How we use this information",
-      "uso": [
+      "useTitle": "How we use this information",
+      "use": [
         "Responding to inquiries, sending proposals and providing support.",
         "Improving the browsing experience, site performance and content quality.",
         "Measuring campaigns, conversions and the performance of ads and analytics.",
         "Protecting the site against fraud, abuse and misuse."
       ],
-      "compartilhamentoTitulo": "Sharing",
-      "compartilhamento": "We may share data with providers that help us operate the site and our customer service, such as hosting, email, traffic analysis, advertising and automation services. When this happens, we require these partners to handle the data securely and only for the contracted purpose.",
-      "segurancaTitulo": "Storage and security",
-      "seguranca": "We adopt reasonable technical and administrative measures to protect information against unauthorized access, alteration, disclosure or improper destruction. We keep data for as long as necessary to fulfill the purposes of this policy, legal obligations and the defense of rights."
+      "sharingTitle": "Sharing",
+      "sharing": "We may share data with providers that help us operate the site and our customer service, such as hosting, email, traffic analysis, advertising and automation services. When this happens, we require these partners to handle the data securely and only for the contracted purpose.",
+      "securityTitle": "Storage and security",
+      "security": "We adopt reasonable technical and administrative measures to protect information against unauthorized access, alteration, disclosure or improper destruction. We keep data for as long as necessary to fulfill the purposes of this policy, legal obligations and the defense of rights."
     },
     "cookies": {
-      "titulo": "2. Cookie Policy",
+      "title": "2. Cookie Policy",
       "p1": "Cookies are small files stored in your browser so the site works properly, remembers preferences and helps measure page usage.",
-      "tiposTitulo": "Types of cookies that may be used",
-      "tipos": [
-        { "termo": "Essential:", "texto": "required for navigation, security and form functionality." },
-        { "termo": "Performance:", "texto": "help us understand how visitors use the site so we can improve content and speed." },
-        { "termo": "Functional:", "texto": "remember preferences and make the experience more convenient." },
-        { "termo": "Advertising and measurement:", "texto": "may be used by tools such as Google Analytics, Google Ads and similar services." }
+      "typesTitle": "Types of cookies that may be used",
+      "types": [
+        { "term": "Essential:", "text": "required for navigation, security and form functionality." },
+        { "term": "Performance:", "text": "help us understand how visitors use the site so we can improve content and speed." },
+        { "term": "Functional:", "text": "remember preferences and make the experience more convenient." },
+        { "term": "Advertising and measurement:", "text": "may be used by tools such as Google Analytics, Google Ads and similar services." }
       ],
-      "terceirosTitulo": "Third-party tools",
-      "terceiros": "This site may use third-party tools for traffic analysis and advertising, including measurement and advertising scripts. These services may set their own cookies to measure results and improve campaign relevance.",
-      "gerenciarTitulo": "How to manage cookies",
-      "gerenciar": "You can block, delete or configure cookies directly in your browser preferences. If you disable essential cookies, some parts of the site may not work properly."
+      "thirdPartyTitle": "Third-party tools",
+      "thirdParty": "This site may use third-party tools for traffic analysis and advertising, including measurement and advertising scripts. These services may set their own cookies to measure results and improve campaign relevance.",
+      "manageTitle": "How to manage cookies",
+      "manage": "You can block, delete or configure cookies directly in your browser preferences. If you disable essential cookies, some parts of the site may not work properly."
     },
-    "direitos": {
-      "titulo": "3. Your rights",
+    "rights": {
+      "title": "3. Your rights",
       "p1": "Where applicable, you may request information about the data we process and exercise rights related to its use.",
-      "lista": [
+      "list": [
         "Confirmation that processing takes place.",
         "Access to, correction and updating of your data.",
         "Request for deletion, restriction of or objection to processing, where applicable.",
         "Withdrawal of consent, when processing relies on that legal basis."
       ]
     },
-    "contato": {
-      "titulo": "4. Contact",
+    "contact": {
+      "title": "4. Contact",
       "p1": "For questions, requests or to exercise rights related to this policy, contact Plivaro at <email></email>.",
       "p2": "We may update this document periodically to reflect changes to the site, the tools we use or legal requirements. We recommend reviewing this page from time to time."
     }

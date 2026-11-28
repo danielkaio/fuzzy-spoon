@@ -5,6 +5,7 @@ import { getTranslations } from "next-intl/server";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Eyebrow } from "@/components/SectionHeader";
+import { ghostButton } from "@/components/styles";
 import { alternates, Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { site } from "@/lib/site";
@@ -22,11 +23,17 @@ export async function generateMetadata({
   };
 }
 
-const indice = ["privacidade", "cookies", "direitos", "contato"] as const;
+/** `id` é a âncora na URL (linkada pelo rodapé e pelo formulário). */
+const sections = [
+  { id: "privacidade", key: "privacy" },
+  { id: "cookies", key: "cookies" },
+  { id: "direitos", key: "rights" },
+  { id: "contato", key: "contact" },
+] as const;
 
-export default async function PoliticaPage() {
+export default async function PrivacyPolicyPage() {
   const t = await getTranslations("Privacy");
-  const lista = (chave: Parameters<typeof t.raw>[0]) => t.raw(chave) as string[];
+  const list = (key: Parameters<typeof t.raw>[0]) => t.raw(key) as string[];
 
   return (
     <>
@@ -50,10 +57,7 @@ export default async function PoliticaPage() {
                   {t("commitment")}
                 </span>
               </div>
-              <Link
-                href="/"
-                className="mt-7 inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-3 font-semibold text-white backdrop-blur transition hover:bg-white/20"
-              >
+              <Link href="/" className={`mt-7 ${ghostButton}`}>
                 <ArrowLeft className="size-4" aria-hidden />
                 {t("back")}
               </Link>
@@ -65,13 +69,13 @@ export default async function PoliticaPage() {
             >
               <h2 className="mb-3.5 font-bold text-fg">{t("tocTitle")}</h2>
               <ul className="flex flex-col gap-2">
-                {indice.map((id) => (
+                {sections.map(({ id, key }) => (
                   <li key={id}>
                     <a
                       href={`#${id}`}
                       className="block rounded-xl border border-transparent bg-surface px-3 py-2.5 text-fg transition hover:translate-x-0.5 hover:border-brand/20"
                     >
-                      {t(`toc.${id}`)}
+                      {t(`toc.${key}`)}
                     </a>
                   </li>
                 ))}
@@ -82,63 +86,63 @@ export default async function PoliticaPage() {
 
         <div className="mx-auto grid max-w-6xl items-start gap-6 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px]">
           <div className="flex flex-col gap-6">
-            <Artigo id="privacidade" titulo={t("privacidade.titulo")}>
-              <p>{t("privacidade.p1")}</p>
+            <Article id="privacidade" title={t("privacy.title")}>
+              <p>{t("privacy.p1")}</p>
               <p className="rounded-2xl border border-brand/15 bg-brand/[0.07] px-5 py-4 text-fg">
-                {t("privacidade.destaque")}
+                {t("privacy.highlight")}
               </p>
 
-              <h3>{t("privacidade.coletaTitulo")}</h3>
-              <Lista itens={lista("privacidade.coleta")} />
+              <h3>{t("privacy.collectionTitle")}</h3>
+              <BulletList items={list("privacy.collection")} />
 
-              <h3>{t("privacidade.usoTitulo")}</h3>
-              <Lista itens={lista("privacidade.uso")} />
+              <h3>{t("privacy.useTitle")}</h3>
+              <BulletList items={list("privacy.use")} />
 
-              <h3>{t("privacidade.compartilhamentoTitulo")}</h3>
-              <p>{t("privacidade.compartilhamento")}</p>
+              <h3>{t("privacy.sharingTitle")}</h3>
+              <p>{t("privacy.sharing")}</p>
 
-              <h3>{t("privacidade.segurancaTitulo")}</h3>
-              <p>{t("privacidade.seguranca")}</p>
-            </Artigo>
+              <h3>{t("privacy.securityTitle")}</h3>
+              <p>{t("privacy.security")}</p>
+            </Article>
 
-            <Artigo id="cookies" titulo={t("cookies.titulo")}>
+            <Article id="cookies" title={t("cookies.title")}>
               <p>{t("cookies.p1")}</p>
 
-              <h3>{t("cookies.tiposTitulo")}</h3>
+              <h3>{t("cookies.typesTitle")}</h3>
               <ul>
-                {(t.raw("cookies.tipos") as { termo: string; texto: string }[]).map(
-                  ({ termo, texto }) => (
-                    <li key={termo}>
-                      <strong>{termo}</strong> {texto}
+                {(t.raw("cookies.types") as { term: string; text: string }[]).map(
+                  ({ term, text }) => (
+                    <li key={term}>
+                      <strong>{term}</strong> {text}
                     </li>
                   ),
                 )}
               </ul>
 
-              <h3>{t("cookies.terceirosTitulo")}</h3>
-              <p>{t("cookies.terceiros")}</p>
+              <h3>{t("cookies.thirdPartyTitle")}</h3>
+              <p>{t("cookies.thirdParty")}</p>
 
-              <h3>{t("cookies.gerenciarTitulo")}</h3>
-              <p>{t("cookies.gerenciar")}</p>
-            </Artigo>
+              <h3>{t("cookies.manageTitle")}</h3>
+              <p>{t("cookies.manage")}</p>
+            </Article>
 
-            <Artigo id="direitos" titulo={t("direitos.titulo")}>
-              <p>{t("direitos.p1")}</p>
-              <Lista itens={lista("direitos.lista")} />
-            </Artigo>
+            <Article id="direitos" title={t("rights.title")}>
+              <p>{t("rights.p1")}</p>
+              <BulletList items={list("rights.list")} />
+            </Article>
 
-            <Artigo id="contato" titulo={t("contato.titulo")}>
+            <Article id="contato" title={t("contact.title")}>
               <p>
-                {t.rich("contato.p1", { email: emailPrivacidade })}
+                {t.rich("contact.p1", { email: privacyEmailLink })}
               </p>
-              <p>{t("contato.p2")}</p>
-            </Artigo>
+              <p>{t("contact.p2")}</p>
+            </Article>
           </div>
 
           <aside className="rounded-2xl border border-line bg-white p-7 shadow-xl shadow-ink/5 lg:sticky lg:top-24">
             <h2 className="mb-3.5 font-bold text-fg">{t("summaryTitle")}</h2>
             <ul className="flex flex-col gap-3">
-              {lista("summary").map((item) => (
+              {list("summary").map((item) => (
                 <li key={item} className="flex gap-2.5 text-sm text-muted">
                   <CircleCheck className="mt-0.5 size-4 shrink-0 text-brand" aria-hidden />
                   {item}
@@ -154,7 +158,7 @@ export default async function PoliticaPage() {
 }
 
 /** <email></email> do texto de contato. */
-function emailPrivacidade() {
+function privacyEmailLink() {
   return (
     <a
       href={`mailto:${site.privacyEmail}`}
@@ -165,23 +169,23 @@ function emailPrivacidade() {
   );
 }
 
-function Lista({ itens }: Readonly<{ itens: string[] }>) {
+function BulletList({ items }: Readonly<{ items: string[] }>) {
   return (
     <ul>
-      {itens.map((item) => (
+      {items.map((item) => (
         <li key={item}>{item}</li>
       ))}
     </ul>
   );
 }
 
-function Artigo({
+function Article({
   id,
-  titulo,
+  title,
   children,
 }: Readonly<{
   id: string;
-  titulo: string;
+  title: string;
   children: React.ReactNode;
 }>) {
   return (
@@ -189,7 +193,7 @@ function Artigo({
       id={id}
       className="scroll-mt-24 rounded-2xl border border-line bg-white p-6 text-muted shadow-[0_8px_28px_rgba(15,15,35,0.05)] sm:p-8 [&_h3]:mb-2 [&_h3]:mt-6 [&_h3]:font-bold [&_h3]:text-fg [&_li]:pl-1 [&_p]:mb-4 [&_strong]:text-fg [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5"
     >
-      <h2 className="mb-4 text-2xl font-bold text-fg">{titulo}</h2>
+      <h2 className="mb-4 text-2xl font-bold text-fg">{title}</h2>
       {children}
     </article>
   );

@@ -7,17 +7,18 @@ import {
   Zap,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { destaque } from "./RichText";
+import { highlight } from "./RichText";
+import { ghostButton, primaryButton } from "./styles";
 
 /** <br></br> do título: só quebra a linha a partir do breakpoint sm. */
-const quebra = () => <br className="hidden sm:block" />;
+const lineBreak = () => <br className="hidden sm:block" />;
 
-const garantias = ["contrato", "entrega", "suporte"] as const;
+const guarantees = ["contract", "delivery", "support"] as const;
 
 const stats = [
-  { valor: "98%", key: "aprovacao" },
-  { valor: "5d", key: "entrega" },
-  { valor: "24/7", key: "suporte" },
+  { value: "98%", key: "approval" },
+  { value: "5d", key: "delivery" },
+  { value: "24/7", key: "support" },
 ] as const;
 
 export function Hero() {
@@ -41,7 +42,7 @@ export function Hero() {
             id="hero-titulo"
             className="mt-6 text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
           >
-            {t.rich("title", { br: quebra, destaque })}
+            {t.rich("title", { br: lineBreak, highlight })}
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-lg text-white/65 lg:mx-0">
@@ -49,17 +50,11 @@ export function Hero() {
           </p>
 
           <div className="mt-9 flex flex-col justify-center gap-3.5 sm:flex-row lg:justify-start">
-            <a
-              href="#proposta"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-7 py-3.5 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-xl hover:shadow-brand/40"
-            >
+            <a href="#proposta" className={primaryButton}>
               <Send className="size-4" aria-hidden />
               {t("ctaPrimary")}
             </a>
-            <a
-              href="#como-funciona"
-              className="group inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-7 py-3.5 font-semibold text-white backdrop-blur transition hover:bg-white/20"
-            >
+            <a href="#como-funciona" className={`group ${ghostButton}`}>
               {t("ctaSecondary")}
               <ArrowRight
                 className="size-4 transition-transform group-hover:translate-x-1"
@@ -69,10 +64,10 @@ export function Hero() {
           </div>
 
           <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white/60 lg:justify-start">
-            {garantias.map((g) => (
+            {guarantees.map((g) => (
               <li key={g} className="flex items-center gap-1.5">
                 <CircleCheck className="size-4 text-teal" aria-hidden />
-                {t(`garantias.${g}`)}
+                {t(`guarantees.${g}`)}
               </li>
             ))}
           </ul>
@@ -92,7 +87,7 @@ export function Hero() {
             <div className="p-5">
               <div className="mb-4 rounded-xl bg-linear-to-br from-brand to-[#3b37ce] p-5">
                 <span className="inline-block rounded-full bg-white/15 px-2 py-0.5 text-xs text-white">
-                  {t("mockup.aprovada")}
+                  {t("mockup.approved")}
                 </span>
                 <div className="mt-3 h-3.5 w-[70%] rounded-md bg-white/70" />
                 <div className="mt-2 h-2.5 w-[90%] rounded-md bg-white/40" />
@@ -106,7 +101,7 @@ export function Hero() {
                     className="flex-1 rounded-lg bg-surface p-2.5 text-center"
                   >
                     <span className="block text-lg font-extrabold text-brand">
-                      {s.valor}
+                      {s.value}
                     </span>
                     <span className="text-[0.7rem] text-muted">
                       {t(`mockup.stats.${s.key}`)}
@@ -119,11 +114,11 @@ export function Hero() {
 
           <div className="absolute -left-5 bottom-10 flex animate-float items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-[#00897a] shadow-xl">
             <MailCheck className="size-4" />
-            {t("mockup.emailEnviado")}
+            {t("mockup.emailSent")}
           </div>
           <div className="absolute -right-3 top-5 flex animate-float items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-[#e04848] shadow-xl [animation-delay:1.5s]">
             <TrendingUp className="size-4" />
-            {t("mockup.conversao")}
+            {t("mockup.conversion")}
           </div>
         </div>
       </div>

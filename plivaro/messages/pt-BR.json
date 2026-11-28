@@ -19,11 +19,11 @@
     "ariaLabel": "English version"
   },
   "Nav": {
-    "servicos": "Serviços",
-    "comoFunciona": "Como funciona",
-    "depoimentos": "Depoimentos",
-    "especialista": "Falar com especialista",
-    "faleConosco": "Fale conosco"
+    "services": "Serviços",
+    "howItWorks": "Como funciona",
+    "testimonials": "Depoimentos",
+    "talkToExpert": "Falar com especialista",
+    "contactUs": "Fale conosco"
   },
   "Header": {
     "mainNav": "Principal",
@@ -35,24 +35,24 @@
   },
   "Hero": {
     "badge": "Pronto em até 5 dias úteis",
-    "title": "Landing pages que <br></br><destaque>convertem visitantes</destaque><br></br> em clientes reais.",
+    "title": "Landing pages que <br></br><highlight>convertem visitantes</highlight><br></br> em clientes reais.",
     "subtitle": "Desenvolvemos hotsites e landing pages de alta performance com integração de APIs, automações e envio de propostas — prontos em até 5 dias úteis.",
     "ctaPrimary": "Solicitar proposta grátis",
     "ctaSecondary": "Ver como funciona",
-    "garantias": {
-      "contrato": "Sem contrato longo",
-      "entrega": "Entrega em 5 dias",
-      "suporte": "Suporte incluso"
+    "guarantees": {
+      "contract": "Sem contrato longo",
+      "delivery": "Entrega em 5 dias",
+      "support": "Suporte incluso"
     },
     "mockup": {
       "url": "plivaro/minha-empresa",
-      "aprovada": "✅ Proposta aprovada!",
-      "emailEnviado": "E-mail enviado!",
-      "conversao": "+320% conversão",
+      "approved": "✅ Proposta aprovada!",
+      "emailSent": "E-mail enviado!",
+      "conversion": "+320% conversão",
       "stats": {
-        "aprovacao": "Aprovação",
-        "entrega": "Entrega",
-        "suporte": "Suporte"
+        "approval": "Aprovação",
+        "delivery": "Entrega",
+        "support": "Suporte"
       }
     }
   },
@@ -61,37 +61,37 @@
     "title": "Soluções digitais completas",
     "description": "Desde a criação da página até a integração com seus sistemas — tudo em um único lugar.",
     "learnMore": "Saiba mais",
-    "learnMoreAria": "Saiba mais sobre {servico}",
+    "learnMoreAria": "Saiba mais sobre {service}",
     "items": {
       "landingPage": {
         "title": "Landing Page",
         "description": "Página de vendas otimizada para conversão, com design profissional, copy persuasivo e carregamento ultrarrápido.",
-        "lista": ["Responsivo (mobile first)", "SEO on-page", "Pixel de rastreamento"]
+        "features": ["Responsivo (mobile first)", "SEO on-page", "Pixel de rastreamento"]
       },
       "hotsite": {
         "title": "Hotsite",
         "description": "Página de campanha ou lançamento com contagem regressiva, inscrições e notificações automáticas.",
-        "lista": ["Countdown dinâmico", "Lista de espera", "E-mail automático"]
+        "features": ["Countdown dinâmico", "Lista de espera", "E-mail automático"]
       },
       "apis": {
         "title": "Integração com APIs",
         "description": "Conectamos sua página a CRMs, ERPs, WhatsApp Business, Stripe, PagSeguro, Hotmart e muito mais.",
-        "lista": ["Webhook personalizado", "RD Station / HubSpot", "Pagamento online"]
+        "features": ["Webhook personalizado", "RD Station / HubSpot", "Pagamento online"]
       },
-      "proposta": {
+      "proposal": {
         "title": "Envio de Proposta",
         "description": "Formulário inteligente que captura o lead e envia a proposta formatada por e-mail automaticamente, em segundos.",
-        "lista": ["E-mail transacional", "Notificação imediata", "Anti-spam integrado"]
+        "features": ["E-mail transacional", "Notificação imediata", "Anti-spam integrado"]
       },
       "analytics": {
         "title": "Analytics & Rastreamento",
         "description": "Instalação de GA4, Meta Pixel, GTM e heatmaps para você saber exatamente de onde vêm seus leads.",
-        "lista": ["Google Analytics 4", "Meta Pixel + CAPI", "Heatmap / Hotjar"]
+        "features": ["Google Analytics 4", "Meta Pixel + CAPI", "Heatmap / Hotjar"]
       },
-      "hospedagem": {
+      "hosting": {
         "title": "Hospedagem & Deploy",
         "description": "Publicamos sua página em domínio próprio com HTTPS, CDN global e uptime de 99,9%.",
-        "lista": ["SSL gratuito", "CDN global", "Deploy em minutos"]
+        "features": ["SSL gratuito", "CDN global", "Deploy em minutos"]
       }
     }
   },
@@ -101,7 +101,7 @@
     "description": "Do briefing ao ar em 5 passos simples.",
     "cta": "Começar pelo passo 1",
     "steps": {
-      "solicite": {
+      "request": {
         "title": "Solicite sua proposta",
         "description": "Preencha o formulário abaixo. Em até 2 horas você recebe a proposta com valores e cronograma."
       },
@@ -109,15 +109,15 @@
         "title": "Briefing & aprovação",
         "description": "Nossa equipe entra em contato, entende seu negócio e envia o briefing completo para aprovação."
       },
-      "desenvolvimento": {
+      "development": {
         "title": "Desenvolvimento",
         "description": "Criamos design, código e integrações. Você acompanha o progresso em tempo real."
       },
-      "revisao": {
+      "review": {
         "title": "Revisão & ajustes",
         "description": "Rodadas de revisão ilimitadas. Você aprova cada detalhe antes do lançamento."
       },
-      "publicacao": {
+      "launch": {
         "title": "Publicação & suporte",
         "description": "Sua página vai ao ar. Suporte técnico incluso por 30 dias após a entrega."
       }
@@ -137,23 +137,23 @@
   },
   "Proposal": {
     "eyebrow": "Vamos começar",
-    "title": "Solicite sua proposta <destaque>gratuitamente</destaque>",
+    "title": "Solicite sua proposta <highlight>gratuitamente</highlight>",
     "description": "Preencha o formulário e receba em até 2 horas uma proposta personalizada com valores, prazo e escopo completo.",
-    "confianca": {
-      "seguranca": "Seus dados estão seguros",
-      "resposta": "Resposta em até 2 horas",
-      "compromisso": "Proposta sem compromisso",
-      "atendimento": "Atendimento humanizado"
+    "trust": {
+      "security": "Seus dados estão seguros",
+      "answer": "Resposta em até 2 horas",
+      "noCommitment": "Proposta sem compromisso",
+      "humanSupport": "Atendimento humanizado"
     },
     "emailPrompt": "Prefere falar por e-mail?"
   },
   "Form": {
     "ariaLabel": "Solicitar proposta",
-    "nome": {
+    "name": {
       "label": "Nome completo",
       "placeholder": "Seu nome"
     },
-    "empresa": {
+    "company": {
       "label": "Empresa",
       "placeholder": "Nome da empresa"
     },
@@ -161,42 +161,42 @@
       "label": "E-mail",
       "placeholder": "seu@email.com"
     },
-    "telefone": {
+    "phone": {
       "label": "Telefone / WhatsApp",
       "placeholder": "(11) 99999-9999"
     },
-    "plano": {
+    "plan": {
       "label": "Plano de interesse",
       "placeholder": "Selecione um plano"
     },
-    "mensagem": {
+    "message": {
       "label": "Conte brevemente sobre seu projeto",
       "placeholder": "Ex.: Quero uma landing page para meu curso online com integração de pagamento..."
     },
-    "planos": {
+    "plans": {
       "starter": "Starter — Landing Page (a partir de R$ 497)",
       "pro": "Pro — Hotsite + Integrações (a partir de R$ 997)",
       "enterprise": "Enterprise — Projeto customizado",
-      "naoSei": "Ainda não sei — quero indicação"
+      "undecided": "Ainda não sei — quero indicação"
     },
     "honeypot": "Não preencha este campo",
-    "enviando": "Enviando...",
-    "enviar": "Enviar proposta",
-    "privacidade": "Ao enviar, você concorda com nossa <link>Política de Privacidade</link>.",
-    "erros": {
-      "nomeCurto": "Informe seu nome.",
-      "emailInvalido": "Informe um e-mail válido.",
-      "planoInvalido": "Selecione um plano."
+    "sending": "Enviando...",
+    "submit": "Enviar proposta",
+    "privacy": "Ao enviar, você concorda com nossa <link>Política de Privacidade</link>.",
+    "errors": {
+      "nameTooShort": "Informe seu nome.",
+      "invalidEmail": "Informe um e-mail válido.",
+      "invalidPlan": "Selecione um plano."
     },
     "status": {
-      "sucesso": "Proposta enviada com sucesso! Retornaremos em até 2 horas úteis.",
-      "requisicaoInvalida": "Requisição inválida.",
-      "limiteExcedido": "Muitas tentativas. Aguarde alguns minutos e tente novamente.",
-      "camposInvalidos": "Revise os campos destacados.",
-      "envioIndisponivel": "Envio indisponível no momento. Escreva para nós por e-mail.",
-      "falhaEnvio": "Não foi possível enviar agora. Tente novamente em instantes.",
-      "erroGenerico": "Não foi possível enviar. Tente novamente.",
-      "erroConexao": "Erro de conexão. Verifique sua internet e tente novamente."
+      "success": "Proposta enviada com sucesso! Retornaremos em até 2 horas úteis.",
+      "invalidRequest": "Requisição inválida.",
+      "rateLimited": "Muitas tentativas. Aguarde alguns minutos e tente novamente.",
+      "invalidFields": "Revise os campos destacados.",
+      "sendingUnavailable": "Envio indisponível no momento. Escreva para nós por e-mail.",
+      "sendFailed": "Não foi possível enviar agora. Tente novamente em instantes.",
+      "genericError": "Não foi possível enviar. Tente novamente.",
+      "connectionError": "Erro de conexão. Verifique sua internet e tente novamente."
     }
   },
   "ServicePage": {
@@ -207,30 +207,30 @@
     },
     "ctaPrimary": "Solicitar proposta grátis",
     "ctaSecondary": "Ver todos os serviços",
-    "destaquesTitulo": "Destaques",
-    "garantiasTitulo": "Em todo projeto",
-    "garantias": [
+    "highlightsTitle": "Destaques",
+    "guaranteesTitle": "Em todo projeto",
+    "guarantees": [
       "Proposta em até 2 horas",
       "Revisões ilimitadas antes do lançamento",
       "Suporte técnico por 30 dias após a entrega"
     ],
-    "inclusoLabel": "O que está incluso",
-    "inclusoTitle": "Tudo o que você recebe",
-    "beneficiosLabel": "Por que contratar",
-    "beneficiosTitle": "O que muda no seu negócio",
-    "idealTitulo": "Ideal para",
+    "includedLabel": "O que está incluso",
+    "includedTitle": "Tudo o que você recebe",
+    "benefitsLabel": "Por que contratar",
+    "benefitsTitle": "O que muda no seu negócio",
+    "idealForTitle": "Ideal para",
     "faqLabel": "Dúvidas",
     "faqTitle": "Perguntas frequentes",
-    "outrosLabel": "Outros serviços",
-    "outrosTitle": "Combine com outras soluções",
-    "outrosDescription": "Os serviços funcionam juntos: monte o pacote que faz sentido para o seu projeto.",
+    "othersLabel": "Outros serviços",
+    "othersTitle": "Combine com outras soluções",
+    "othersDescription": "Os serviços funcionam juntos: monte o pacote que faz sentido para o seu projeto.",
     "items": {
       "landingPage": {
         "metaTitle": "Criação de Landing Page de Alta Conversão",
         "metaDescription": "Landing pages com design profissional, copy persuasivo, SEO on-page e carregamento ultrarrápido. Pronta em até 5 dias úteis. Solicite sua proposta grátis.",
-        "headline": "Landing pages feitas para <destaque>vender</destaque>",
+        "headline": "Landing pages feitas para <highlight>vender</highlight>",
         "intro": "Uma página única, focada em um objetivo: transformar o visitante em lead ou cliente. Cuidamos do design, do texto, da velocidade e da medição — você cuida das vendas.",
-        "incluso": [
+        "included": [
           "Design exclusivo alinhado à sua marca",
           "Layout responsivo, pensado primeiro para o celular",
           "Estrutura de copy focada em conversão",
@@ -240,30 +240,30 @@
           "Otimização de imagens e carregamento rápido",
           "Botão de WhatsApp e links para redes sociais"
         ],
-        "beneficios": [
-          { "titulo": "Mais conversão", "texto": "Cada seção tem um papel: atrair, convencer e levar ao clique. Nada de distrações que tiram o visitante do caminho." },
-          { "titulo": "Carregamento rápido", "texto": "Página leve e otimizada, que abre rápido mesmo em conexões móveis — e não desperdiça o dinheiro dos seus anúncios." },
-          { "titulo": "Resultados medidos", "texto": "Rastreamento configurado desde o primeiro dia para você saber quantos visitantes viraram leads." }
+        "benefits": [
+          { "title": "Mais conversão", "text": "Cada seção tem um papel: atrair, convencer e levar ao clique. Nada de distrações que tiram o visitante do caminho." },
+          { "title": "Carregamento rápido", "text": "Página leve e otimizada, que abre rápido mesmo em conexões móveis — e não desperdiça o dinheiro dos seus anúncios." },
+          { "title": "Resultados medidos", "text": "Rastreamento configurado desde o primeiro dia para você saber quantos visitantes viraram leads." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Lançamento de produtos e cursos online",
           "Campanhas de Google Ads e Meta Ads",
           "Captação de leads para prestadores de serviço",
           "Validação rápida de uma ideia de negócio"
         ],
         "faq": [
-          { "pergunta": "Em quanto tempo a landing page fica pronta?", "resposta": "Em até 5 dias úteis após a aprovação do briefing, na maioria dos projetos. Páginas com integrações mais complexas podem levar um pouco mais — o prazo exato vem na proposta." },
-          { "pergunta": "Quanto custa uma landing page?", "resposta": "O plano Starter começa em R$ 497. O valor final depende do número de seções, do conteúdo e das integrações; você recebe a proposta detalhada em até 2 horas." },
-          { "pergunta": "Preciso enviar os textos e as imagens?", "resposta": "Não necessariamente. Podemos escrever a copy a partir do briefing e usar imagens de bancos licenciados. Se você já tiver material, melhor ainda." },
-          { "pergunta": "Posso pedir alterações depois de pronta?", "resposta": "Sim. As revisões são ilimitadas até você aprovar o lançamento, e o suporte técnico continua por 30 dias após a entrega." }
+          { "question": "Em quanto tempo a landing page fica pronta?", "answer": "Em até 5 dias úteis após a aprovação do briefing, na maioria dos projetos. Páginas com integrações mais complexas podem levar um pouco mais — o prazo exato vem na proposta." },
+          { "question": "Quanto custa uma landing page?", "answer": "O plano Starter começa em R$ 497. O valor final depende do número de seções, do conteúdo e das integrações; você recebe a proposta detalhada em até 2 horas." },
+          { "question": "Preciso enviar os textos e as imagens?", "answer": "Não necessariamente. Podemos escrever a copy a partir do briefing e usar imagens de bancos licenciados. Se você já tiver material, melhor ainda." },
+          { "question": "Posso pedir alterações depois de pronta?", "answer": "Sim. As revisões são ilimitadas até você aprovar o lançamento, e o suporte técnico continua por 30 dias após a entrega." }
         ]
       },
       "hotsite": {
         "metaTitle": "Hotsite para Campanhas, Eventos e Lançamentos",
         "metaDescription": "Hotsites com contagem regressiva, inscrições, lista de espera e e-mails automáticos para campanhas, eventos e lançamentos. Solicite sua proposta grátis.",
-        "headline": "Hotsites que fazem seu lançamento <destaque>acontecer</destaque>",
+        "headline": "Hotsites que fazem seu lançamento <highlight>acontecer</highlight>",
         "intro": "Uma página de campanha com data marcada: contagem regressiva, inscrições, lista de espera e notificações automáticas para manter o público engajado até o grande dia.",
-        "incluso": [
+        "included": [
           "Design temático para a campanha ou evento",
           "Contagem regressiva dinâmica",
           "Formulário de inscrição ou lista de espera",
@@ -273,30 +273,30 @@
           "Rastreamento de inscrições e origem do tráfego",
           "Página de agradecimento personalizada"
         ],
-        "beneficios": [
-          { "titulo": "Senso de urgência", "texto": "A contagem regressiva e as vagas limitadas incentivam o visitante a se inscrever agora, não depois." },
-          { "titulo": "Público aquecido", "texto": "Quem entra na lista recebe confirmação na hora e chega ao lançamento já interessado." },
-          { "titulo": "Campanha sob controle", "texto": "Você acompanha inscrições e canais de origem em tempo real para ajustar a divulgação." }
+        "benefits": [
+          { "title": "Senso de urgência", "text": "A contagem regressiva e as vagas limitadas incentivam o visitante a se inscrever agora, não depois." },
+          { "title": "Público aquecido", "text": "Quem entra na lista recebe confirmação na hora e chega ao lançamento já interessado." },
+          { "title": "Campanha sob controle", "text": "Você acompanha inscrições e canais de origem em tempo real para ajustar a divulgação." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Eventos presenciais e online",
           "Lançamentos de infoprodutos",
           "Campanhas sazonais e promoções",
           "Pré-venda e lista de espera de produtos"
         ],
         "faq": [
-          { "pergunta": "Qual a diferença entre hotsite e landing page?", "resposta": "A landing page foca em uma conversão contínua. O hotsite é feito para uma campanha com data definida e costuma ter mais conteúdo: programação, contagem regressiva, inscrições e comunicação automática." },
-          { "pergunta": "O hotsite continua no ar depois do evento?", "resposta": "Sim, se você quiser. Podemos transformá-lo em uma página de conteúdo gravado, de próxima edição ou redirecioná-lo para outro endereço." },
-          { "pergunta": "Quanto custa um hotsite?", "resposta": "O plano Pro, com hotsite e integrações, começa em R$ 997. O valor final depende do escopo e vem detalhado na proposta." },
-          { "pergunta": "Consigo exportar a lista de inscritos?", "resposta": "Sim. Os inscritos podem ir direto para sua ferramenta de e-mail marketing ou CRM, ou ser exportados em planilha." }
+          { "question": "Qual a diferença entre hotsite e landing page?", "answer": "A landing page foca em uma conversão contínua. O hotsite é feito para uma campanha com data definida e costuma ter mais conteúdo: programação, contagem regressiva, inscrições e comunicação automática." },
+          { "question": "O hotsite continua no ar depois do evento?", "answer": "Sim, se você quiser. Podemos transformá-lo em uma página de conteúdo gravado, de próxima edição ou redirecioná-lo para outro endereço." },
+          { "question": "Quanto custa um hotsite?", "answer": "O plano Pro, com hotsite e integrações, começa em R$ 997. O valor final depende do escopo e vem detalhado na proposta." },
+          { "question": "Consigo exportar a lista de inscritos?", "answer": "Sim. Os inscritos podem ir direto para sua ferramenta de e-mail marketing ou CRM, ou ser exportados em planilha." }
         ]
       },
       "apis": {
         "metaTitle": "Integração com APIs, CRMs e Meios de Pagamento",
         "metaDescription": "Conectamos sua página a CRMs, ERPs, WhatsApp Business, Stripe, PagSeguro, Hotmart, RD Station, HubSpot e webhooks personalizados. Solicite sua proposta.",
-        "headline": "Sua página <destaque>conectada</destaque> aos seus sistemas",
+        "headline": "Sua página <highlight>conectada</highlight> aos seus sistemas",
         "intro": "Leads, pedidos e pagamentos não precisam ser copiados à mão. Integramos sua página às ferramentas que você já usa para que os dados cheguem sozinhos ao lugar certo.",
-        "incluso": [
+        "included": [
           "Mapeamento dos dados e do fluxo de integração",
           "Envio de leads para RD Station, HubSpot e outros CRMs",
           "Pagamento online com Stripe, PagSeguro ou Hotmart",
@@ -306,30 +306,30 @@
           "Tratamento de erros e tentativas automáticas",
           "Documentação do que foi integrado"
         ],
-        "beneficios": [
-          { "titulo": "Menos trabalho manual", "texto": "Os dados fluem automaticamente da página para o CRM, o ERP ou a planilha, sem copiar e colar." },
-          { "titulo": "Resposta mais rápida", "texto": "O time comercial recebe o lead na hora e consegue entrar em contato enquanto o interesse está alto." },
-          { "titulo": "Dados confiáveis", "texto": "Validação e tratamento de erros evitam leads perdidos ou duplicados no meio do caminho." }
+        "benefits": [
+          { "title": "Menos trabalho manual", "text": "Os dados fluem automaticamente da página para o CRM, o ERP ou a planilha, sem copiar e colar." },
+          { "title": "Resposta mais rápida", "text": "O time comercial recebe o lead na hora e consegue entrar em contato enquanto o interesse está alto." },
+          { "title": "Dados confiáveis", "text": "Validação e tratamento de erros evitam leads perdidos ou duplicados no meio do caminho." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Empresas que usam CRM no processo comercial",
           "Vendas online com pagamento na própria página",
           "Times que atendem por WhatsApp",
           "Negócios com sistemas próprios ou ERP"
         ],
         "faq": [
-          { "pergunta": "Vocês integram com qualquer sistema?", "resposta": "Com qualquer sistema que ofereça API ou webhook. Os mais comuns são RD Station, HubSpot, Stripe, PagSeguro, Hotmart e WhatsApp Business; para outros, avaliamos a documentação no briefing." },
-          { "pergunta": "Posso integrar uma página que já existe?", "resposta": "Sim. Analisamos a página atual e dizemos na proposta se a integração pode ser feita nela ou se vale a pena reconstruí-la." },
-          { "pergunta": "Os dados dos meus clientes ficam seguros?", "resposta": "As integrações usam conexões criptografadas (HTTPS) e as chaves de acesso ficam no servidor, nunca expostas no navegador." },
-          { "pergunta": "E se a integração parar de funcionar?", "resposta": "Configuramos tratamento de erros e alertas. Durante os 30 dias de suporte, corrigimos qualquer falha sem custo adicional." }
+          { "question": "Vocês integram com qualquer sistema?", "answer": "Com qualquer sistema que ofereça API ou webhook. Os mais comuns são RD Station, HubSpot, Stripe, PagSeguro, Hotmart e WhatsApp Business; para outros, avaliamos a documentação no briefing." },
+          { "question": "Posso integrar uma página que já existe?", "answer": "Sim. Analisamos a página atual e dizemos na proposta se a integração pode ser feita nela ou se vale a pena reconstruí-la." },
+          { "question": "Os dados dos meus clientes ficam seguros?", "answer": "As integrações usam conexões criptografadas (HTTPS) e as chaves de acesso ficam no servidor, nunca expostas no navegador." },
+          { "question": "E se a integração parar de funcionar?", "answer": "Configuramos tratamento de erros e alertas. Durante os 30 dias de suporte, corrigimos qualquer falha sem custo adicional." }
         ]
       },
-      "proposta": {
+      "proposal": {
         "metaTitle": "Formulário com Envio Automático de Proposta por E-mail",
         "metaDescription": "Formulário inteligente que captura o lead e envia a proposta formatada por e-mail em segundos, com notificação imediata e anti-spam. Solicite sua proposta.",
-        "headline": "Propostas enviadas em <destaque>segundos</destaque>, não em dias",
+        "headline": "Propostas enviadas em <highlight>segundos</highlight>, não em dias",
         "intro": "O cliente preenche o formulário e recebe a proposta formatada por e-mail na mesma hora. Você é notificado imediatamente e pode focar em fechar o negócio.",
-        "incluso": [
+        "included": [
           "Formulário inteligente com validação dos campos",
           "Modelo de proposta em e-mail com a sua marca",
           "E-mail transacional com boa entregabilidade",
@@ -339,30 +339,30 @@
           "Envio do lead para CRM ou planilha (opcional)",
           "Testes de envio nos principais provedores de e-mail"
         ],
-        "beneficios": [
-          { "titulo": "Atendimento instantâneo", "texto": "O cliente recebe a resposta enquanto ainda está pensando na sua empresa — não dias depois." },
-          { "titulo": "Padrão profissional", "texto": "Toda proposta sai com o mesmo visual, as mesmas informações e sem erros de digitação." },
-          { "titulo": "Menos spam, mais leads reais", "texto": "Filtros invisíveis bloqueiam robôs sem colocar obstáculos para quem é cliente de verdade." }
+        "benefits": [
+          { "title": "Atendimento instantâneo", "text": "O cliente recebe a resposta enquanto ainda está pensando na sua empresa — não dias depois." },
+          { "title": "Padrão profissional", "text": "Toda proposta sai com o mesmo visual, as mesmas informações e sem erros de digitação." },
+          { "title": "Menos spam, mais leads reais", "text": "Filtros invisíveis bloqueiam robôs sem colocar obstáculos para quem é cliente de verdade." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Prestadores de serviço com orçamentos frequentes",
           "Agências e consultorias",
           "Empresas com tabela de planos ou pacotes",
           "Times comerciais que querem responder mais rápido"
         ],
         "faq": [
-          { "pergunta": "A proposta pode ter valores diferentes conforme a escolha do cliente?", "resposta": "Sim. A proposta pode variar de acordo com o plano, a quantidade ou outras opções escolhidas no formulário." },
-          { "pergunta": "Os e-mails vão cair no spam?", "resposta": "Usamos um serviço de e-mail transacional e configuramos a autenticação do seu domínio (SPF, DKIM e DMARC) para maximizar a entrega na caixa de entrada." },
-          { "pergunta": "Posso usar o formulário na minha página atual?", "resposta": "Sim. O formulário pode ser incluído em uma página nova ou adaptado ao site que você já tem." },
-          { "pergunta": "Quem recebe a notificação do novo lead?", "resposta": "Quem você definir: um ou vários e-mails do seu time, e opcionalmente o seu CRM." }
+          { "question": "A proposta pode ter valores diferentes conforme a escolha do cliente?", "answer": "Sim. A proposta pode variar de acordo com o plano, a quantidade ou outras opções escolhidas no formulário." },
+          { "question": "Os e-mails vão cair no spam?", "answer": "Usamos um serviço de e-mail transacional e configuramos a autenticação do seu domínio (SPF, DKIM e DMARC) para maximizar a entrega na caixa de entrada." },
+          { "question": "Posso usar o formulário na minha página atual?", "answer": "Sim. O formulário pode ser incluído em uma página nova ou adaptado ao site que você já tem." },
+          { "question": "Quem recebe a notificação do novo lead?", "answer": "Quem você definir: um ou vários e-mails do seu time, e opcionalmente o seu CRM." }
         ]
       },
       "analytics": {
         "metaTitle": "Analytics e Rastreamento: GA4, Meta Pixel, GTM e Heatmaps",
         "metaDescription": "Instalação e configuração de Google Analytics 4, Meta Pixel com API de Conversões, Google Tag Manager e heatmaps para saber de onde vêm seus leads.",
-        "headline": "Saiba exatamente <destaque>de onde vêm</destaque> seus clientes",
+        "headline": "Saiba exatamente <highlight>de onde vêm</highlight> seus clientes",
         "intro": "Instalamos e configuramos as ferramentas de medição para que cada lead, clique e venda seja registrado — e você invista mais no que dá resultado.",
-        "incluso": [
+        "included": [
           "Google Analytics 4 com eventos de conversão",
           "Google Tag Manager organizado e documentado",
           "Meta Pixel com API de Conversões (CAPI)",
@@ -372,30 +372,30 @@
           "Testes e validação de todos os eventos",
           "Orientação para ler os principais relatórios"
         ],
-        "beneficios": [
-          { "titulo": "Investimento com direção", "texto": "Descubra quais campanhas e canais trazem clientes e corte o que só gasta verba." },
-          { "titulo": "Anúncios mais eficientes", "texto": "Com conversões bem medidas, os algoritmos do Google e da Meta otimizam melhor suas campanhas." },
-          { "titulo": "Entenda o comportamento", "texto": "Heatmaps mostram onde o visitante clica, até onde rola e em que ponto desiste." }
+        "benefits": [
+          { "title": "Investimento com direção", "text": "Descubra quais campanhas e canais trazem clientes e corte o que só gasta verba." },
+          { "title": "Anúncios mais eficientes", "text": "Com conversões bem medidas, os algoritmos do Google e da Meta otimizam melhor suas campanhas." },
+          { "title": "Entenda o comportamento", "text": "Heatmaps mostram onde o visitante clica, até onde rola e em que ponto desiste." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Quem investe em tráfego pago",
           "Páginas que recebem visitas mas convertem pouco",
           "Empresas que nunca configuraram a medição",
           "Migração para o Google Analytics 4"
         ],
         "faq": [
-          { "pergunta": "Vocês configuram o rastreamento em um site que já existe?", "resposta": "Sim. Podemos instalar e organizar a medição em páginas criadas por nós ou por terceiros, desde que tenhamos acesso para incluir os scripts." },
-          { "pergunta": "Por que usar a API de Conversões da Meta?", "resposta": "Ela envia os eventos pelo servidor, além do navegador. Isso reduz perdas causadas por bloqueadores e restrições de privacidade e melhora a otimização dos anúncios." },
-          { "pergunta": "O rastreamento respeita a LGPD?", "resposta": "Configuramos a medição conforme a política de privacidade do seu site e podemos incluir um aviso de cookies para registrar o consentimento do visitante." },
-          { "pergunta": "Eu fico com o acesso às contas?", "resposta": "Sim. As contas de Analytics, Tag Manager e Pixel ficam no seu nome; nós apenas recebemos acesso para configurar." }
+          { "question": "Vocês configuram o rastreamento em um site que já existe?", "answer": "Sim. Podemos instalar e organizar a medição em páginas criadas por nós ou por terceiros, desde que tenhamos acesso para incluir os scripts." },
+          { "question": "Por que usar a API de Conversões da Meta?", "answer": "Ela envia os eventos pelo servidor, além do navegador. Isso reduz perdas causadas por bloqueadores e restrições de privacidade e melhora a otimização dos anúncios." },
+          { "question": "O rastreamento respeita a LGPD?", "answer": "Configuramos a medição conforme a política de privacidade do seu site e podemos incluir um aviso de cookies para registrar o consentimento do visitante." },
+          { "question": "Eu fico com o acesso às contas?", "answer": "Sim. As contas de Analytics, Tag Manager e Pixel ficam no seu nome; nós apenas recebemos acesso para configurar." }
         ]
       },
-      "hospedagem": {
+      "hosting": {
         "metaTitle": "Hospedagem e Deploy com HTTPS, CDN Global e Domínio Próprio",
         "metaDescription": "Publicamos sua página em domínio próprio com SSL gratuito, CDN global, uptime de 99,9% e deploy em minutos. Solicite sua proposta grátis.",
-        "headline": "Sua página no ar, <destaque>rápida e segura</destaque>",
+        "headline": "Sua página no ar, <highlight>rápida e segura</highlight>",
         "intro": "Cuidamos de toda a parte técnica da publicação: domínio, certificado de segurança, CDN e monitoramento. Sua página abre rápido em qualquer lugar e fica disponível 24 horas por dia.",
-        "incluso": [
+        "included": [
           "Configuração do domínio próprio e DNS",
           "Certificado SSL (HTTPS) gratuito e renovado automaticamente",
           "CDN global para carregamento rápido",
@@ -405,22 +405,22 @@
           "Sitemap e robots.txt configurados",
           "Monitoramento de disponibilidade"
         ],
-        "beneficios": [
-          { "titulo": "Velocidade em qualquer lugar", "texto": "A CDN entrega a página a partir do servidor mais próximo do visitante, no Brasil ou no exterior." },
-          { "titulo": "Segurança e confiança", "texto": "HTTPS em todas as páginas: o navegador mostra o cadeado e o Google valoriza sites seguros." },
-          { "titulo": "Sem dor de cabeça", "texto": "Nada de painéis de hospedagem complicados. Você pede a alteração e ela vai ao ar em minutos." }
+        "benefits": [
+          { "title": "Velocidade em qualquer lugar", "text": "A CDN entrega a página a partir do servidor mais próximo do visitante, no Brasil ou no exterior." },
+          { "title": "Segurança e confiança", "text": "HTTPS em todas as páginas: o navegador mostra o cadeado e o Google valoriza sites seguros." },
+          { "title": "Sem dor de cabeça", "text": "Nada de painéis de hospedagem complicados. Você pede a alteração e ela vai ao ar em minutos." }
         ],
-        "idealPara": [
+        "idealFor": [
           "Quem ainda não tem domínio ou hospedagem",
           "Páginas lentas em hospedagens compartilhadas",
           "Migração de sites antigos sem perder links",
           "Campanhas com picos de acesso"
         ],
         "faq": [
-          { "pergunta": "Preciso já ter um domínio?", "resposta": "Não. Ajudamos você a registrar o domínio em seu nome. Se já tiver um, apenas configuramos o apontamento." },
-          { "pergunta": "Vou perder posição no Google ao migrar?", "resposta": "Configuramos redirecionamentos dos endereços antigos para os novos, o que preserva os links e a relevância já conquistada." },
-          { "pergunta": "A página aguenta muitos acessos ao mesmo tempo?", "resposta": "Sim. A CDN distribui a carga e absorve picos de tráfego, como os de uma campanha ou lançamento." },
-          { "pergunta": "Como faço para atualizar a página depois?", "resposta": "Você nos envia a alteração e publicamos em minutos. Durante os 30 dias de suporte, ajustes técnicos estão inclusos." }
+          { "question": "Preciso já ter um domínio?", "answer": "Não. Ajudamos você a registrar o domínio em seu nome. Se já tiver um, apenas configuramos o apontamento." },
+          { "question": "Vou perder posição no Google ao migrar?", "answer": "Configuramos redirecionamentos dos endereços antigos para os novos, o que preserva os links e a relevância já conquistada." },
+          { "question": "A página aguenta muitos acessos ao mesmo tempo?", "answer": "Sim. A CDN distribui a carga e absorve picos de tráfego, como os de uma campanha ou lançamento." },
+          { "question": "Como faço para atualizar a página depois?", "answer": "Você nos envia a alteração e publicamos em minutos. Durante os 30 dias de suporte, ajustes técnicos estão inclusos." }
         ]
       }
     }
@@ -430,13 +430,13 @@
     "navTitle": "Navegação",
     "servicesTitle": "Serviços",
     "contactTitle": "Contato",
-    "servicos": {
+    "services": {
       "landingPage": "Landing Page",
       "hotsite": "Hotsite de Evento",
       "apis": "Integração com APIs",
-      "proposta": "Envio de Proposta",
+      "proposal": "Envio de Proposta",
       "analytics": "Analytics & Rastreamento",
-      "hospedagem": "Hospedagem & Deploy"
+      "hosting": "Hospedagem & Deploy"
     },
     "copyright": "© 2026 <strong>Plivaro</strong>. Todos os direitos reservados.",
     "privacy": "Política de Privacidade",
@@ -444,10 +444,10 @@
   },
   "OpenGraph": {
     "alt": "Plivaro — Landing pages que convertem visitantes em clientes reais",
-    "tituloInicio": "Landing pages que",
-    "tituloDestaque": "convertem visitantes",
-    "tituloFim": "em clientes reais.",
-    "subtitulo": "Hotsites, integrações e automações · prontos em até 5 dias úteis"
+    "titleStart": "Landing pages que",
+    "titleHighlight": "convertem visitantes",
+    "titleEnd": "em clientes reais.",
+    "subtitle": "Hotsites, integrações e automações · prontos em até 5 dias úteis"
   },
   "Privacy": {
     "metaTitle": "Política de Privacidade e Cookies",
@@ -460,10 +460,10 @@
     "back": "Voltar para a página inicial",
     "tocTitle": "Nesta página",
     "toc": {
-      "privacidade": "Política de Privacidade",
+      "privacy": "Política de Privacidade",
       "cookies": "Política de Cookies",
-      "direitos": "Seus direitos",
-      "contato": "Contato"
+      "rights": "Seus direitos",
+      "contact": "Contato"
     },
     "summaryTitle": "Resumo rápido",
     "summary": [
@@ -472,55 +472,55 @@
       "Você pode controlar cookies no seu navegador.",
       "Pedidos e dúvidas podem ser enviados por e-mail."
     ],
-    "privacidade": {
-      "titulo": "1. Política de Privacidade",
+    "privacy": {
+      "title": "1. Política de Privacidade",
       "p1": "A Plivaro respeita a sua privacidade e trata dados pessoais apenas para finalidades legítimas, informadas e compatíveis com a relação que você mantém conosco.",
-      "destaque": "Quando você preenche o formulário de proposta ou entra em contato, usamos as informações para responder sua solicitação, montar a proposta comercial e dar continuidade ao atendimento.",
-      "coletaTitulo": "Dados que podemos coletar",
-      "coleta": [
+      "highlight": "Quando você preenche o formulário de proposta ou entra em contato, usamos as informações para responder sua solicitação, montar a proposta comercial e dar continuidade ao atendimento.",
+      "collectionTitle": "Dados que podemos coletar",
+      "collection": [
         "Nome, empresa, e-mail, telefone e mensagem enviados nos formulários do site.",
         "Dados de navegação, como endereço IP, navegador, páginas acessadas, tempo de visita e origem do acesso.",
         "Identificadores de cookies e eventos de medição, quando habilitados no navegador."
       ],
-      "usoTitulo": "Como usamos essas informações",
-      "uso": [
+      "useTitle": "Como usamos essas informações",
+      "use": [
         "Responder contatos, enviar propostas e prestar suporte.",
         "Melhorar a experiência de navegação, desempenho do site e qualidade do conteúdo.",
         "Medir campanhas, conversões e desempenho de anúncios e analytics.",
         "Proteger o site contra fraude, abuso e uso indevido."
       ],
-      "compartilhamentoTitulo": "Compartilhamento",
-      "compartilhamento": "Podemos compartilhar dados com fornecedores que nos ajudam a operar o site e o atendimento, como serviços de hospedagem, e-mail, análise de tráfego, publicidade e automação. Quando isso acontece, exigimos que esses parceiros tratem os dados com segurança e apenas para a finalidade contratada.",
-      "segurancaTitulo": "Armazenamento e segurança",
-      "seguranca": "Adotamos medidas técnicas e administrativas razoáveis para proteger as informações contra acesso não autorizado, alteração, divulgação ou destruição indevida. Mantemos os dados pelo tempo necessário para cumprir as finalidades desta política, obrigações legais e defesa de direitos."
+      "sharingTitle": "Compartilhamento",
+      "sharing": "Podemos compartilhar dados com fornecedores que nos ajudam a operar o site e o atendimento, como serviços de hospedagem, e-mail, análise de tráfego, publicidade e automação. Quando isso acontece, exigimos que esses parceiros tratem os dados com segurança e apenas para a finalidade contratada.",
+      "securityTitle": "Armazenamento e segurança",
+      "security": "Adotamos medidas técnicas e administrativas razoáveis para proteger as informações contra acesso não autorizado, alteração, divulgação ou destruição indevida. Mantemos os dados pelo tempo necessário para cumprir as finalidades desta política, obrigações legais e defesa de direitos."
     },
     "cookies": {
-      "titulo": "2. Política de Cookies",
+      "title": "2. Política de Cookies",
       "p1": "Cookies são pequenos arquivos gravados no seu navegador para que o site funcione corretamente, lembre preferências e ajude a medir o uso da página.",
-      "tiposTitulo": "Tipos de cookies que podem ser usados",
-      "tipos": [
-        { "termo": "Essenciais:", "texto": "necessários para navegação, segurança e funcionamento de formulários." },
-        { "termo": "Desempenho:", "texto": "ajudam a entender como os visitantes usam o site para melhorar conteúdo e velocidade." },
-        { "termo": "Funcionais:", "texto": "lembram preferências e tornam a experiência mais prática." },
-        { "termo": "Publicidade e medição:", "texto": "podem ser usados por ferramentas como Google Analytics, Google Ads e serviços semelhantes." }
+      "typesTitle": "Tipos de cookies que podem ser usados",
+      "types": [
+        { "term": "Essenciais:", "text": "necessários para navegação, segurança e funcionamento de formulários." },
+        { "term": "Desempenho:", "text": "ajudam a entender como os visitantes usam o site para melhorar conteúdo e velocidade." },
+        { "term": "Funcionais:", "text": "lembram preferências e tornam a experiência mais prática." },
+        { "term": "Publicidade e medição:", "text": "podem ser usados por ferramentas como Google Analytics, Google Ads e serviços semelhantes." }
       ],
-      "terceirosTitulo": "Ferramentas de terceiros",
-      "terceiros": "Este site pode usar ferramentas de terceiros para análise de acesso e anúncios, incluindo scripts de medição e publicidade. Esses serviços podem definir cookies próprios para medir resultados e melhorar a relevância de campanhas.",
-      "gerenciarTitulo": "Como gerenciar cookies",
-      "gerenciar": "Você pode bloquear, apagar ou configurar cookies diretamente nas preferências do seu navegador. Ao desativar cookies essenciais, algumas partes do site podem não funcionar corretamente."
+      "thirdPartyTitle": "Ferramentas de terceiros",
+      "thirdParty": "Este site pode usar ferramentas de terceiros para análise de acesso e anúncios, incluindo scripts de medição e publicidade. Esses serviços podem definir cookies próprios para medir resultados e melhorar a relevância de campanhas.",
+      "manageTitle": "Como gerenciar cookies",
+      "manage": "Você pode bloquear, apagar ou configurar cookies diretamente nas preferências do seu navegador. Ao desativar cookies essenciais, algumas partes do site podem não funcionar corretamente."
     },
-    "direitos": {
-      "titulo": "3. Seus direitos",
+    "rights": {
+      "title": "3. Seus direitos",
       "p1": "Você pode solicitar, conforme aplicável, informações sobre os dados tratados e exercer direitos relacionados ao seu uso.",
-      "lista": [
+      "list": [
         "Confirmação da existência de tratamento.",
         "Acesso, correção e atualização de dados.",
         "Solicitação de exclusão, limitação ou oposição ao tratamento, quando cabível.",
         "Revogação de consentimento, quando o tratamento depender dessa base legal."
       ]
     },
-    "contato": {
-      "titulo": "4. Contato",
+    "contact": {
+      "title": "4. Contato",
       "p1": "Para dúvidas, solicitações ou exercício de direitos relacionados a esta política, fale com a Plivaro pelo e-mail <email></email>.",
       "p2": "Podemos atualizar este documento periodicamente para refletir mudanças no site, em ferramentas utilizadas ou em exigências legais. Recomendamos revisar esta página de tempos em tempos."
     }

@@ -19,6 +19,8 @@
   --color-line: #e5e7eb;
   --color-surface: #f8f9ff;
 
+  --shadow-card: 0 12px 40px rgb(108 99 255 / 0.14);
+
   --animate-float: float 3s ease-in-out infinite;
 
   @keyframes float {

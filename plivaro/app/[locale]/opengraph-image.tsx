@@ -1,20 +1,36 @@
 import { ImageResponse } from "next/og";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
+import { site } from "@/lib/site";
 
-export const alt = "Plivaro — Landing pages que convertem visitantes em clientes reais";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+const size = { width: 1200, height: 630 };
+
+function resolveLocale(param: string): Locale {
+  return hasLocale(routing.locales, param) ? param : routing.defaultLocale;
+}
+
+// Um `export const alt` seria igual em todos os idiomas; assim o texto
+// alternativo vem de messages › OpenGraph.alt.
+export async function generateImageMetadata({
+  params,
+}: {
+  params: { locale: string };
+}) {
+  const t = await getTranslations({
+    locale: resolveLocale(params.locale),
+    namespace: "OpenGraph",
+  });
+  return [{ id: "default", alt: t("alt"), size, contentType: "image/png" }];
+}
 
 export default async function Image({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }) {
-  const { locale: param } = await params;
-  const locale = hasLocale(routing.locales, param) ? param : routing.defaultLocale;
-  const t = await getTranslations({ locale, namespace: "OpenGraph" });
+  const { locale } = await params;
+  const t = await getTranslations({ locale: resolveLocale(locale), namespace: "OpenGraph" });
 
   return new ImageResponse(
     (
@@ -46,16 +62,16 @@ export default async function Image({
           >
             ⚡
           </div>
-          <div style={{ fontSize: 48, fontWeight: 800 }}>Plivaro</div>
+          <div style={{ fontSize: 48, fontWeight: 800 }}>{site.name}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <div style={{ fontSize: 72, fontWeight: 800, lineHeight: 1.1, display: "flex", flexWrap: "wrap" }}>
-            {t("tituloInicio")}&nbsp;
-            <span style={{ color: "#a78bfa" }}>{t("tituloDestaque")}</span>
-            &nbsp;{t("tituloFim")}
+            {t("titleStart")}&nbsp;
+            <span style={{ color: "#a78bfa" }}>{t("titleHighlight")}</span>
+            &nbsp;{t("titleEnd")}
           </div>
           <div style={{ fontSize: 30, color: "rgba(255,255,255,0.65)" }}>
-            {t("subtitulo")}
+            {t("subtitle")}
           </div>
         </div>
       </div>

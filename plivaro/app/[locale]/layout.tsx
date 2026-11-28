@@ -31,7 +31,7 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title: {
       default: t("title"),
-      template: "%s | Plivaro",
+      template: `%s | ${site.name}`,
     },
     description: t("description"),
     alternates: links,

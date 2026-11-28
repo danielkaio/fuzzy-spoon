@@ -2,14 +2,14 @@ import { Clock, HandCoins, Headset, Mail, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Eyebrow } from "./SectionHeader";
 import { ProposalForm } from "./ProposalForm";
-import { destaque } from "./RichText";
+import { highlight } from "./RichText";
 import { site } from "@/lib/site";
 
-const confianca = [
-  { icon: ShieldCheck, key: "seguranca" },
-  { icon: Clock, key: "resposta" },
-  { icon: HandCoins, key: "compromisso" },
-  { icon: Headset, key: "atendimento" },
+const trustItems = [
+  { icon: ShieldCheck, key: "security" },
+  { icon: Clock, key: "answer" },
+  { icon: HandCoins, key: "noCommitment" },
+  { icon: Headset, key: "humanSupport" },
 ] as const;
 
 export function ProposalSection() {
@@ -28,17 +28,17 @@ export function ProposalSection() {
             id="proposta-titulo"
             className="mt-4 text-3xl font-extrabold tracking-tight text-fg sm:text-4xl"
           >
-            {t.rich("title", { destaque })}
+            {t.rich("title", { highlight })}
           </h2>
           <p className="mt-4 text-muted">{t("description")}</p>
 
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-            {confianca.map(({ icon: Icon, key }) => (
+            {trustItems.map(({ icon: Icon, key }) => (
               <li key={key} className="flex items-center gap-3 text-muted">
                 <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-brand/10 text-brand">
                   <Icon className="size-4.5" aria-hidden />
                 </span>
-                {t(`confianca.${key}`)}
+                {t(`trust.${key}`)}
               </li>
             ))}
           </ul>
