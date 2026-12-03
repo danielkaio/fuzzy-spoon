@@ -123,10 +123,10 @@ function buildEmailHtml(data: Proposal, siteLanguage: string): string {
     const raw = data[field];
     let value = raw ? escapeHtml(raw).replace(/\n/g, "<br/>") : "—";
     if (field === "email") {
-      value = `<a href="mailto:${escapeHtml(raw)}" style="color:#6C63FF;">${value}</a>`;
+      value = `<a href="mailto:${escapeHtml(raw)}" style="color:#1E3BEA;">${value}</a>`;
     }
     if (field === "plan") {
-      value = `<span style="background:#f0eeff;color:#6C63FF;padding:3px 10px;border-radius:20px;font-weight:600;">${value}</span>`;
+      value = `<span style="background:#eef1fe;color:#1E3BEA;padding:3px 10px;border-radius:20px;font-weight:600;">${value}</span>`;
     }
     const border = i > 0 ? "border-top:1px solid #f0f0f0;" : "";
     return `<tr style="${border}"><td style="padding:10px 0;color:#888;font-weight:600;width:120px;vertical-align:top;">${label}</td><td style="padding:10px 0;">${value}</td></tr>`;
@@ -138,7 +138,7 @@ function buildEmailHtml(data: Proposal, siteLanguage: string): string {
 <head><meta charset="UTF-8"/></head>
 <body style="margin:0;padding:0;background:#f4f4f8;font-family:Arial,sans-serif;">
   <div style="max-width:600px;margin:40px auto;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.08);">
-    <div style="background:linear-gradient(135deg,#6C63FF,#3B37CE);padding:32px 40px;">
+    <div style="background:#1E3BEA;padding:32px 40px;">
       <h1 style="color:#fff;margin:0;font-size:22px;">📩 Nova solicitação</h1>
       <p style="color:rgba(255,255,255,.8);margin:4px 0 0;">Recebida em ${receivedAt}</p>
     </div>

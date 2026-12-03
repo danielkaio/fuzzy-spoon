@@ -43,34 +43,28 @@ export default async function Image({
           justifyContent: "space-between",
           padding: 80,
           color: "#fff",
-          background:
-            "linear-gradient(135deg, #0f0f23 0%, #1a1250 60%, #0f0f23 100%)",
+          background: "#1e3bea",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+        <div style={{ display: "flex", alignItems: "flex-end", gap: 8 }}>
+          <div style={{ fontSize: 48, fontWeight: 800 }}>{site.name}</div>
           <div
             style={{
-              width: 72,
-              height: 72,
-              borderRadius: 18,
-              background: "linear-gradient(135deg, #6C63FF, #4F46E5)",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontSize: 44,
+              width: 14,
+              height: 14,
+              borderRadius: 3,
+              background: "#ffe14d",
+              marginBottom: 12,
             }}
-          >
-            ⚡
-          </div>
-          <div style={{ fontSize: 48, fontWeight: 800 }}>{site.name}</div>
+          />
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
-          <div style={{ fontSize: 72, fontWeight: 800, lineHeight: 1.1, display: "flex", flexWrap: "wrap" }}>
+          <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.05, display: "flex", flexWrap: "wrap" }}>
             {t("titleStart")}&nbsp;
-            <span style={{ color: "#a78bfa" }}>{t("titleHighlight")}</span>
+            <span style={{ color: "#ffe14d" }}>{t("titleHighlight")}</span>
             &nbsp;{t("titleEnd")}
           </div>
-          <div style={{ fontSize: 30, color: "rgba(255,255,255,0.65)" }}>
+          <div style={{ fontSize: 30, color: "rgba(255,255,255,0.8)" }}>
             {t("subtitle")}
           </div>
         </div>

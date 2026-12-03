@@ -1,11 +1,4 @@
-import {
-  ArrowRight,
-  CircleCheck,
-  MailCheck,
-  Send,
-  TrendingUp,
-  Zap,
-} from "lucide-react";
+import { ArrowRight, Check, Send } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { highlight } from "./RichText";
 import { ghostButton, primaryButton } from "./styles";
@@ -15,112 +8,48 @@ const lineBreak = () => <br className="hidden sm:block" />;
 
 const guarantees = ["contract", "delivery", "support"] as const;
 
-const stats = [
-  { value: "98%", key: "approval" },
-  { value: "5d", key: "delivery" },
-  { value: "24/7", key: "support" },
-] as const;
-
 export function Hero() {
   const t = useTranslations("Hero");
 
   return (
     <section
       aria-labelledby="hero-titulo"
-      className="bg-hero relative flex min-h-[100svh] items-center overflow-hidden pb-20 pt-32"
+      className="flex min-h-[90svh] items-center bg-brand pb-20 pt-36"
     >
-      <div aria-hidden className="bg-grid absolute inset-0" />
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
+        <h1
+          id="hero-titulo"
+          className="font-display text-[2.4rem] font-extrabold leading-[1.02] text-white sm:text-6xl lg:text-[4.25rem]"
+        >
+          {t.rich("title", { br: lineBreak, highlight })}
+        </h1>
 
-      <div className="relative mx-auto grid w-full max-w-6xl items-center gap-16 px-4 sm:px-6 lg:grid-cols-2">
-        <div className="text-center lg:text-left">
-          <span className="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/15 px-3.5 py-1.5 text-sm font-semibold text-brand-light">
-            <Zap className="size-4 fill-current" aria-hidden />
-            {t("badge")}
-          </span>
+        <p className="mt-8 max-w-2xl text-lg text-white/80 sm:text-xl">
+          {t("subtitle")}
+        </p>
 
-          <h1
-            id="hero-titulo"
-            className="mt-6 text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]"
-          >
-            {t.rich("title", { br: lineBreak, highlight })}
-          </h1>
-
-          <p className="mx-auto mt-6 max-w-xl text-lg text-white/65 lg:mx-0">
-            {t("subtitle")}
-          </p>
-
-          <div className="mt-9 flex flex-col justify-center gap-3.5 sm:flex-row lg:justify-start">
-            <a href="#proposta" className={primaryButton}>
-              <Send className="size-4" aria-hidden />
-              {t("ctaPrimary")}
-            </a>
-            <a href="#como-funciona" className={`group ${ghostButton}`}>
-              {t("ctaSecondary")}
-              <ArrowRight
-                className="size-4 transition-transform group-hover:translate-x-1"
-                aria-hidden
-              />
-            </a>
-          </div>
-
-          <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white/60 lg:justify-start">
-            {guarantees.map((g) => (
-              <li key={g} className="flex items-center gap-1.5">
-                <CircleCheck className="size-4 text-teal" aria-hidden />
-                {t(`guarantees.${g}`)}
-              </li>
-            ))}
-          </ul>
+        <div className="mt-10 flex flex-col gap-3.5 sm:flex-row">
+          <a href="#proposta" className={primaryButton}>
+            <Send className="size-4" aria-hidden />
+            {t("ctaPrimary")}
+          </a>
+          <a href="#como-funciona" className={`group ${ghostButton}`}>
+            {t("ctaSecondary")}
+            <ArrowRight
+              className="size-4 transition-transform group-hover:translate-x-1"
+              aria-hidden
+            />
+          </a>
         </div>
 
-        {/* Mockup ilustrativo */}
-        <div aria-hidden className="relative hidden lg:block">
-          <div className="overflow-hidden rounded-2xl bg-white shadow-[0_32px_80px_rgba(0,0,0,0.45)] [transform:perspective(1000px)_rotateY(-6deg)_rotateX(2deg)]">
-            <div className="flex items-center gap-1.5 bg-[#1e1e2e] px-3.5 py-2.5">
-              <span className="size-2.5 rounded-full bg-[#ff5f57]" />
-              <span className="size-2.5 rounded-full bg-[#febc2e]" />
-              <span className="size-2.5 rounded-full bg-[#28c840]" />
-              <span className="ml-2.5 rounded bg-white/10 px-2.5 py-0.5 text-[0.7rem] text-white/50">
-                {t("mockup.url")}
-              </span>
-            </div>
-            <div className="p-5">
-              <div className="mb-4 rounded-xl bg-linear-to-br from-brand to-[#3b37ce] p-5">
-                <span className="inline-block rounded-full bg-white/15 px-2 py-0.5 text-xs text-white">
-                  {t("mockup.approved")}
-                </span>
-                <div className="mt-3 h-3.5 w-[70%] rounded-md bg-white/70" />
-                <div className="mt-2 h-2.5 w-[90%] rounded-md bg-white/40" />
-                <div className="mt-2 h-2.5 w-[60%] rounded-md bg-white/30" />
-                <div className="mt-4 h-7 w-[40%] rounded-md bg-white/90" />
-              </div>
-              <div className="flex gap-3">
-                {stats.map((s) => (
-                  <div
-                    key={s.key}
-                    className="flex-1 rounded-lg bg-surface p-2.5 text-center"
-                  >
-                    <span className="block text-lg font-extrabold text-brand">
-                      {s.value}
-                    </span>
-                    <span className="text-[0.7rem] text-muted">
-                      {t(`mockup.stats.${s.key}`)}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <div className="absolute -left-5 bottom-10 flex animate-float items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-[#00897a] shadow-xl">
-            <MailCheck className="size-4" />
-            {t("mockup.emailSent")}
-          </div>
-          <div className="absolute -right-3 top-5 flex animate-float items-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-[#e04848] shadow-xl [animation-delay:1.5s]">
-            <TrendingUp className="size-4" />
-            {t("mockup.conversion")}
-          </div>
-        </div>
+        <ul className="mt-12 flex flex-wrap gap-x-8 gap-y-2 border-t border-white/20 pt-6 text-white/85">
+          {guarantees.map((g) => (
+            <li key={g} className="flex items-center gap-2">
+              <Check className="size-4 text-mark" aria-hidden />
+              {t(`guarantees.${g}`)}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

@@ -10,12 +10,7 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
   const tSite = useTranslations("Site");
 
   return (
-    <footer className="relative overflow-hidden bg-ink text-white/70">
-      <div
-        aria-hidden
-        className="absolute inset-x-0 top-0 h-0.5 bg-linear-to-r from-transparent via-brand to-transparent opacity-70"
-      />
-
+    <footer className="bg-ink text-white/70">
       {!compact && (
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-10 px-4 pb-12 pt-14 sm:px-6 sm:pt-16 md:grid-cols-3 lg:grid-cols-[2fr_1fr_1fr_1.3fr] lg:gap-10">
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
@@ -47,7 +42,7 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
 
           <FooterCol title={t("contactTitle")} className="col-span-2 md:col-span-1">
             <li className="flex items-center gap-3 py-1">
-              <Mail className="size-4 shrink-0 text-brand" aria-hidden />
+              <Mail className="size-4 shrink-0 text-white/40" aria-hidden />
               <a
                 href={`mailto:${site.contactEmail}`}
                 className="text-white/75 transition-colors wrap-anywhere hover:text-white"
@@ -56,11 +51,11 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
               </a>
             </li>
             <li className="flex items-center gap-3 py-1">
-              <MapPin className="size-4 shrink-0 text-brand" aria-hidden />
+              <MapPin className="size-4 shrink-0 text-white/40" aria-hidden />
               {tSite("location")}
             </li>
             <li className="flex items-center gap-3 py-1">
-              <Clock className="size-4 shrink-0 text-brand" aria-hidden />
+              <Clock className="size-4 shrink-0 text-white/40" aria-hidden />
               {tSite("hours")}
             </li>
           </FooterCol>

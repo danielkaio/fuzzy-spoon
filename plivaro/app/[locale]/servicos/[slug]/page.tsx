@@ -18,7 +18,6 @@ import {
   findService,
   serviceHref,
   services,
-  serviceStyle,
   site,
   type Service,
 } from "@/lib/site";
@@ -98,12 +97,12 @@ async function resolveService(params: Params): Promise<Service> {
 async function ServiceTop({ params }: Readonly<{ params: Params }>) {
   const service = await resolveService(params);
   return (
-    <div style={serviceStyle(service)}>
+    <>
       <ServiceHero service={service} />
       <ServiceIncluded service={service} />
       <ServiceBenefits service={service} />
       <ServiceJsonLd service={service} />
-    </div>
+    </>
   );
 }
 

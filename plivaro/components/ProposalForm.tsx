@@ -99,7 +99,7 @@ export function ProposalForm() {
       onSubmit={onSubmit}
       noValidate
       aria-label={t("ariaLabel")}
-      className="reveal relative rounded-3xl border border-line bg-white p-6 shadow-[0_8px_40px_rgba(0,0,0,0.06)] sm:p-9"
+      className="relative rounded-2xl border border-line bg-white p-6 sm:p-9"
     >
       <div className="grid gap-x-4 sm:grid-cols-2">
         <Field id="name" label={t("name.label")} required error={errorText(errors.name)}>
@@ -201,7 +201,7 @@ export function ProposalForm() {
       <button
         type="submit"
         disabled={sending}
-        className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-7 py-4 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-xl hover:shadow-brand/35 disabled:cursor-wait disabled:opacity-80 disabled:hover:translate-y-0"
+        className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-7 py-4 font-semibold text-white transition-colors hover:bg-brand-dark disabled:cursor-wait disabled:opacity-80"
       >
         {sending ? (
           <>
@@ -287,7 +287,7 @@ function privacyLink(chunks: React.ReactNode) {
   return (
     <Link
       href="/politica-privacidade-cookies#privacidade"
-      className="font-medium text-brand-dark underline-offset-2 hover:underline"
+      className="font-medium text-brand hover:underline"
     >
       {chunks}
     </Link>

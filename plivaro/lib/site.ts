@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import type { LucideIcon } from "lucide-react";
 import {
   ChartLine,
@@ -57,7 +56,6 @@ export type Service = {
   /** Endereço da página do serviço: /servicos/<slug>. */
   slug: string;
   icon: LucideIcon;
-  color: string;
 };
 
 /**
@@ -65,21 +63,17 @@ export type Service = {
  * conteúdo da página de cada um vem de messages › ServicePage.items.
  */
 export const services: Service[] = [
-  { key: "landingPage", slug: "landing-page", icon: LayoutTemplate, color: "#6C63FF" },
-  { key: "hotsite", slug: "hotsite", icon: Flame, color: "#FF6B6B" },
-  { key: "apis", slug: "integracao-apis", icon: Plug, color: "#00BFA6" },
-  { key: "proposal", slug: "envio-de-proposta", icon: MailCheck, color: "#F7B731" },
-  { key: "analytics", slug: "analytics-rastreamento", icon: ChartLine, color: "#A855F7" },
-  { key: "hosting", slug: "hospedagem-deploy", icon: Rocket, color: "#3B82F6" },
+  { key: "landingPage", slug: "landing-page", icon: LayoutTemplate },
+  { key: "hotsite", slug: "hotsite", icon: Flame },
+  { key: "apis", slug: "integracao-apis", icon: Plug },
+  { key: "proposal", slug: "envio-de-proposta", icon: MailCheck },
+  { key: "analytics", slug: "analytics-rastreamento", icon: ChartLine },
+  { key: "hosting", slug: "hospedagem-deploy", icon: Rocket },
 ];
 
 export const serviceHref = (s: Pick<Service, "slug">) => `/servicos/${s.slug}`;
 
 export const findService = (slug: string) => services.find((s) => s.slug === slug);
-
-/** Expõe a cor do serviço como `--c`, usada pelas classes `text-(--c)` etc. */
-export const serviceStyle = (s: Pick<Service, "color">) =>
-  ({ "--c": s.color }) as CSSProperties;
 
 /** Passos do processo, na ordem; o texto vem de messages › Process.steps. */
 export const steps = [

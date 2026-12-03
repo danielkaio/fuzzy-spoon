@@ -37,10 +37,8 @@ export function Header({ variant = "home" }: Readonly<HeaderProps>) {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-100 transition-all duration-300 ${
-        solid
-          ? "bg-ink/90 py-3 shadow-lg shadow-black/20 backdrop-blur-xl"
-          : "py-5"
+      className={`fixed inset-x-0 top-0 z-100 transition-[background-color,padding] duration-300 ${
+        solid ? "bg-ink py-3" : "py-5"
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 sm:gap-6 sm:px-6 lg:gap-8">
@@ -65,7 +63,7 @@ export function Header({ variant = "home" }: Readonly<HeaderProps>) {
             <LocaleSwitcher />
             <Link
               href="/#proposta"
-              className="hidden rounded-xl bg-brand px-5 py-2 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-lg hover:shadow-brand/40 sm:inline-flex"
+              className="hidden rounded-xl bg-mark px-5 py-2 text-sm font-semibold text-ink transition-colors hover:bg-mark-dark sm:inline-flex"
             >
               {t("cta")}
             </Link>
@@ -85,7 +83,7 @@ export function Header({ variant = "home" }: Readonly<HeaderProps>) {
             <LocaleSwitcher />
             <Link
               href="/"
-              className="inline-flex rounded-xl bg-brand px-5 py-2 text-sm font-semibold text-white transition hover:bg-brand-dark"
+              className="inline-flex rounded-xl bg-mark px-5 py-2 text-sm font-semibold text-ink transition-colors hover:bg-mark-dark"
             >
               {t("backToSite")}
             </Link>
@@ -115,7 +113,7 @@ export function Header({ variant = "home" }: Readonly<HeaderProps>) {
               <Link
                 href="/#proposta"
                 onClick={() => setOpen(false)}
-                className="flex justify-center rounded-xl bg-brand px-5 py-3 font-semibold text-white"
+                className="flex justify-center rounded-xl bg-mark px-5 py-3 font-semibold text-ink"
               >
                 {t("cta")}
               </Link>

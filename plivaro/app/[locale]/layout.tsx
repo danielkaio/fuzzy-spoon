@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Archivo } from "next/font/google";
 import { notFound } from "next/navigation";
 import Script from "next/script";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -9,10 +9,12 @@ import { routing } from "@/i18n/routing";
 import { SITE_URL, site } from "@/lib/site";
 import "../globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+// Fonte variável com o eixo de largura: títulos usam a versão expandida
+// (`font-display`), o texto corrido a largura normal.
+const archivo = Archivo({
+  variable: "--font-archivo",
+  subsets: ["latin", "latin-ext"],
+  axes: ["wdth"],
 });
 
 export function generateStaticParams() {
@@ -52,7 +54,7 @@ export async function generateMetadata({
 }
 
 export const viewport: Viewport = {
-  themeColor: "#0f0f23",
+  themeColor: "#1e3bea",
 };
 
 export default async function LocaleLayout({
@@ -66,7 +68,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${jakarta.variable} antialiased`}>
+    <html lang={locale} className={`${archivo.variable} antialiased`}>
       <body className="min-h-dvh font-sans leading-relaxed">
         <a
           href="#conteudo"

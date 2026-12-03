@@ -4,7 +4,6 @@ import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { Eyebrow } from "@/components/SectionHeader";
 import { ghostButton } from "@/components/styles";
 import { alternates, Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -38,16 +37,15 @@ export default async function PrivacyPolicyPage() {
   return (
     <>
       <Header variant="legal" />
-      <main id="conteudo" className="bg-linear-to-b from-surface to-white">
-        <section className="bg-hero relative overflow-hidden pb-14 pt-32 sm:pt-36">
-          <div className="relative mx-auto grid max-w-6xl items-start gap-8 px-4 sm:px-6 lg:grid-cols-[1.35fr_0.85fr]">
+      <main id="conteudo" className="bg-surface">
+        <section className="bg-brand pb-14 pt-32 sm:pt-36">
+          <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 sm:px-6 lg:grid-cols-[1.35fr_0.85fr]">
             <div>
-              <Eyebrow tone="dark">{t("eyebrow")}</Eyebrow>
-              <h1 className="mt-4 text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl">
+              <h1 className="font-display text-4xl font-extrabold leading-[1.04] text-balance text-white sm:text-5xl">
                 {t("title")}
               </h1>
-              <p className="mt-5 max-w-2xl text-white/70">{t("intro")}</p>
-              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/70">
+              <p className="mt-5 max-w-2xl text-white/80">{t("intro")}</p>
+              <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-white/80">
                 <span className="inline-flex items-center gap-2">
                   <Calendar className="size-4" aria-hidden />
                   {t("updated")}
@@ -65,7 +63,7 @@ export default async function PrivacyPolicyPage() {
 
             <nav
               aria-label={t("tocTitle")}
-              className="rounded-2xl border border-line/80 bg-white/95 p-7 shadow-2xl shadow-ink/20"
+              className="rounded-2xl bg-white p-7"
             >
               <h2 className="mb-3.5 font-bold text-fg">{t("tocTitle")}</h2>
               <ul className="flex flex-col gap-2">
@@ -73,7 +71,7 @@ export default async function PrivacyPolicyPage() {
                   <li key={id}>
                     <a
                       href={`#${id}`}
-                      className="block rounded-xl border border-transparent bg-surface px-3 py-2.5 text-fg transition hover:translate-x-0.5 hover:border-brand/20"
+                      className="block rounded-xl bg-surface px-3 py-2.5 text-fg transition-colors hover:bg-brand-soft hover:text-brand"
                     >
                       {t(`toc.${key}`)}
                     </a>
@@ -88,7 +86,7 @@ export default async function PrivacyPolicyPage() {
           <div className="flex flex-col gap-6">
             <Article id="privacidade" title={t("privacy.title")}>
               <p>{t("privacy.p1")}</p>
-              <p className="rounded-2xl border border-brand/15 bg-brand/[0.07] px-5 py-4 text-fg">
+              <p className="rounded-2xl bg-brand-soft px-5 py-4 text-fg">
                 {t("privacy.highlight")}
               </p>
 
@@ -139,7 +137,7 @@ export default async function PrivacyPolicyPage() {
             </Article>
           </div>
 
-          <aside className="rounded-2xl border border-line bg-white p-7 shadow-xl shadow-ink/5 lg:sticky lg:top-24">
+          <aside className="rounded-2xl border border-line bg-white p-7 lg:sticky lg:top-24">
             <h2 className="mb-3.5 font-bold text-fg">{t("summaryTitle")}</h2>
             <ul className="flex flex-col gap-3">
               {list("summary").map((item) => (
@@ -162,7 +160,7 @@ function privacyEmailLink() {
   return (
     <a
       href={`mailto:${site.privacyEmail}`}
-      className="font-semibold text-brand-dark hover:underline"
+      className="font-semibold text-brand hover:underline"
     >
       {site.privacyEmail}
     </a>
@@ -191,9 +189,9 @@ function Article({
   return (
     <article
       id={id}
-      className="scroll-mt-24 rounded-2xl border border-line bg-white p-6 text-muted shadow-[0_8px_28px_rgba(15,15,35,0.05)] sm:p-8 [&_h3]:mb-2 [&_h3]:mt-6 [&_h3]:font-bold [&_h3]:text-fg [&_li]:pl-1 [&_p]:mb-4 [&_strong]:text-fg [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5"
+      className="scroll-mt-24 rounded-2xl border border-line bg-white p-6 text-muted sm:p-8 [&_h3]:mb-2 [&_h3]:mt-6 [&_h3]:font-bold [&_h3]:text-fg [&_li]:pl-1 [&_p]:mb-4 [&_strong]:text-fg [&_ul]:flex [&_ul]:list-disc [&_ul]:flex-col [&_ul]:gap-2 [&_ul]:pl-5"
     >
-      <h2 className="mb-4 text-2xl font-bold text-fg">{title}</h2>
+      <h2 className="mb-4 font-display text-2xl font-extrabold text-fg">{title}</h2>
       {children}
     </article>
   );

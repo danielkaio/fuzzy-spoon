@@ -1,13 +1,12 @@
 type SectionHeaderProps = {
-  label: string;
   title: string;
   description?: string;
   tone?: "light" | "dark";
   id?: string;
 };
 
+/** Título da seção; com descrição, os dois ficam lado a lado em telas largas. */
 export function SectionHeader({
-  label,
   title,
   description,
   tone = "light",
@@ -15,11 +14,14 @@ export function SectionHeader({
 }: Readonly<SectionHeaderProps>) {
   const dark = tone === "dark";
   return (
-    <div className="reveal mx-auto mb-14 max-w-2xl text-center">
-      <Eyebrow tone={tone}>{label}</Eyebrow>
+    <div
+      className={`mb-12 grid gap-4 lg:mb-16 ${
+        description ? "lg:grid-cols-[1.1fr_1fr] lg:items-end lg:gap-16" : ""
+      }`}
+    >
       <h2
         id={id}
-        className={`mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl ${
+        className={`font-display text-3xl font-extrabold leading-[1.05] text-balance sm:text-[2.6rem] ${
           dark ? "text-white" : "text-fg"
         }`}
       >
@@ -27,31 +29,11 @@ export function SectionHeader({
       </h2>
       {description && (
         <p
-          className={`mt-4 text-lg ${dark ? "text-white/60" : "text-muted"}`}
+          className={`max-w-xl text-lg ${dark ? "text-white/65" : "text-muted"}`}
         >
           {description}
         </p>
       )}
     </div>
-  );
-}
-
-export function Eyebrow({
-  children,
-  tone = "light",
-}: Readonly<{
-  children: React.ReactNode;
-  tone?: "light" | "dark";
-}>) {
-  return (
-    <span
-      className={`inline-block rounded-full px-3 py-1 text-xs font-bold uppercase tracking-[0.1em] ${
-        tone === "dark"
-          ? "bg-brand/20 text-brand-light"
-          : "bg-brand/10 text-brand-dark"
-      }`}
-    >
-      {children}
-    </span>
   );
 }

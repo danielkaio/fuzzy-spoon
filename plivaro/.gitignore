@@ -40,3 +40,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# skills locais do agente (impeccable etc.): instaladas por máquina, não versionar
+/.agents/
+/.claude/
+/skills-lock.json
+/.impeccable/
