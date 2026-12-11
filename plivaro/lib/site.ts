@@ -20,6 +20,11 @@ export const site = {
   name: "Plivaro",
   contactEmail: "daniel@plivaro.com.br",
   privacyEmail: "abidala@plivaro.com.br",
+  /**
+   * WhatsApp só com dígitos, com DDI e DDD (ex.: "5511912345678").
+   * Vazio, o botão flutuante não aparece.
+   */
+  whatsapp:"5511984770804" ,   
   gaId: "G-4LMB7WFWT4",
   googleAdsId: "AW-18552737645",
   adsenseClient: "ca-pub-8360693037438432",

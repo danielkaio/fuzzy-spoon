@@ -405,6 +405,10 @@
       }
     }
   },
+  "WhatsApp": {
+    "label": "Chat on WhatsApp (opens in a new tab)",
+    "message": "Hi! I found Plivaro through your website and would like a proposal."
+  },
   "Footer": {
     "about": "Landing pages and microsites with API integrations and automation, ready in up to 5 business days.",
     "navTitle": "Navigation",

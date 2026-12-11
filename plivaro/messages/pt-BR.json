@@ -405,6 +405,10 @@
       }
     }
   },
+  "WhatsApp": {
+    "label": "Falar no WhatsApp (abre em nova aba)",
+    "message": "Olá! Vim pelo site da Plivaro e gostaria de uma proposta."
+  },
   "Footer": {
     "about": "Landing pages e hotsites com integração de APIs e automações, prontos em até 5 dias úteis.",
     "navTitle": "Navegação",

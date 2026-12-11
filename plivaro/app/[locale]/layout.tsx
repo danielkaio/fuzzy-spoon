@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Script from "next/script";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { alternates } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { SITE_URL, site } from "@/lib/site";
@@ -88,6 +89,8 @@ export default async function LocaleLayout({
         >
           {children}
         </NextIntlClientProvider>
+
+        <WhatsAppButton />
 
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`}
