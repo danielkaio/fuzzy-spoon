@@ -97,7 +97,8 @@ export default async function LocaleLayout({
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', '${site.gaId}');`}
+gtag('config', '${site.gaId}');
+gtag('config', '${site.googleAdsId}');`}
         </Script>
         <Script
           src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`}

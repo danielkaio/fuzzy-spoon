@@ -21,6 +21,7 @@ export const site = {
   contactEmail: "daniel@plivaro.com.br",
   privacyEmail: "abidala@plivaro.com.br",
   gaId: "G-4LMB7WFWT4",
+  googleAdsId: "AW-18552737645",
   adsenseClient: "ca-pub-8360693037438432",
 };
 
