@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Plivaro | Professional Landing Pages and Websites",
-    "description": "We build high-converting landing pages and microsites with API integrations and automation. Request your free proposal.",
+    "title": "Plivaro | Landing Pages and Custom Web Systems",
+    "description": "We build high-converting landing pages and custom web systems with API integrations and automation. Request your free proposal.",
     "ogLocale": "en_US"
   },
   "Layout": {
@@ -34,18 +34,18 @@
     "backToSite": "Back to site"
   },
   "Hero": {
-    "title": "Landing pages that <br></br><highlight>turn visitors</highlight><br></br> into real customers.",
-    "subtitle": "We build landing pages and microsites that send leads to your CRM, take payments and email the proposal on their own.",
+    "title": "Landing pages and systems <br></br><highlight>built for you</highlight><br></br> to grow your business.",
+    "subtitle": "We build landing pages that turn visitors into customers and web systems that organize your operations: dashboards, customer portals and automation connected to your CRM, payments and email.",
     "ctaPrimary": "Request a free proposal",
     "ctaSecondary": "See how it works",
     "guarantees": {
       "contract": "No long-term contract",
-      "delivery": "Delivered in 5 days",
+      "delivery": "Landing page in 5 days",
       "support": "Support included"
     }
   },
   "Services": {
-    "title": "From the first screen to the lead in your CRM",
+    "title": "From the first screen to the system that runs your business",
     "description": "We handle design, code, integrations and hosting, so you don’t have to coordinate several vendors.",
     "learnMore": "Learn more",
     "learnMoreAria": "Learn more about {service}",
@@ -54,6 +54,11 @@
         "title": "Landing page",
         "description": "A sales page with a single goal, copy written for your audience and fast loading on mobile.",
         "features": ["Responsive (mobile first)", "On-page SEO", "Tracking pixel"]
+      },
+      "systems": {
+        "title": "Custom systems",
+        "description": "Web systems built around your process: admin dashboard, customer portal, scheduling, records and reports.",
+        "features": ["Dashboard with login", "Database", "Reports and permissions"]
       },
       "hotsite": {
         "title": "Microsite",
@@ -105,7 +110,7 @@
       },
       "launch": {
         "title": "Launch & support",
-        "description": "Your page goes live. Technical support included for 30 days after delivery."
+        "description": "Your project goes live. Technical support included for 30 days after delivery."
       }
     }
   },
@@ -155,12 +160,12 @@
     },
     "message": {
       "label": "Tell us briefly about your project",
-      "placeholder": "E.g.: I want a landing page for my online course with payment integration..."
+      "placeholder": "E.g.: I want a landing page for my online course or a system to manage orders and customers..."
     },
     "plans": {
       "starter": "Starter: landing page (from R$ 497)",
       "pro": "Pro: microsite and integrations (from R$ 997)",
-      "enterprise": "Enterprise: custom project",
+      "enterprise": "Enterprise: web system or custom project",
       "undecided": "Not sure yet, I’d like a recommendation"
     },
     "honeypot": "Do not fill out this field",
@@ -236,6 +241,39 @@
           { "question": "How much does a landing page cost?", "answer": "The Starter plan starts at R$ 497. The final price depends on the number of sections, the content and the integrations; you get a detailed proposal within 2 hours." },
           { "question": "Do I need to provide the copy and images?", "answer": "Not necessarily. We can write the copy from the briefing and use licensed stock images. If you already have material, even better." },
           { "question": "Can I request changes after it’s done?", "answer": "Yes. Reviews are unlimited until you approve the launch, and technical support continues for 30 days after delivery." }
+        ]
+      },
+      "systems": {
+        "metaTitle": "Custom web system development",
+        "metaDescription": "Custom web systems: admin dashboard, customer portal, scheduling, records, reports and integrations with the tools you already use. Request your free proposal.",
+        "headline": "Web systems built around <highlight>your process</highlight>",
+        "intro": "When spreadsheets, scattered messages and generic tools can no longer keep up, we build a web system that works the way your company does. You and your team use it in the browser, on desktop or mobile.",
+        "included": [
+          "Mapping of your process and business rules",
+          "Admin dashboard with login and role-based permissions",
+          "Custom records, search and filters",
+          "Database with automatic backups",
+          "Real-time reports and metrics",
+          "Customer or partner portal (optional)",
+          "Integration with CRM, ERP, payments and WhatsApp",
+          "Hosting, monitoring and user documentation"
+        ],
+        "benefits": [
+          { "title": "Your process, your way", "text": "The system follows your company’s rules, instead of you bending your work to fit an off-the-shelf tool." },
+          { "title": "Everything in one place", "text": "Customers, orders, schedules and metrics live together, not scattered across spreadsheets and chats." },
+          { "title": "Grows with you", "text": "We start with the essentials and add modules as the business needs them, without rebuilding from scratch." }
+        ],
+        "idealFor": [
+          "Companies running operations on spreadsheets",
+          "Scheduling, bookings and order management",
+          "Portals for customers, students or partners",
+          "Internal tools and management dashboards"
+        ],
+        "faq": [
+          { "question": "How long does it take to build a system?", "answer": "It depends on the scope. A first version with the core features usually takes 3 to 8 weeks. The timeline for each stage is in the proposal." },
+          { "question": "How much does a custom system cost?", "answer": "The price depends on the screens, rules and integrations. After the briefing you get a proposal with a fixed scope, timeline and price, with no surprises." },
+          { "question": "Do I own the system?", "answer": "Yes. The code, the database and the domain are yours. We hand over documentation so any team can carry on with it." },
+          { "question": "Who maintains it after delivery?", "answer": "Technical support is included for 30 days. After that, we offer maintenance and development plans for new features." }
         ]
       },
       "hotsite": {
@@ -410,12 +448,13 @@
     "message": "Hi! I found Plivaro through your website and would like a proposal."
   },
   "Footer": {
-    "about": "Landing pages and microsites with API integrations and automation, ready in up to 5 business days.",
+    "about": "Landing pages, microsites and custom web systems, with API integrations and automation.",
     "navTitle": "Navigation",
     "servicesTitle": "Services",
     "contactTitle": "Contact",
     "services": {
       "landingPage": "Landing page",
+      "systems": "Custom systems",
       "hotsite": "Event microsite",
       "apis": "API integration",
       "proposal": "Proposal delivery",
@@ -427,11 +466,11 @@
     "cookies": "Cookie Policy"
   },
   "OpenGraph": {
-    "alt": "Plivaro: landing pages that turn visitors into real customers",
-    "titleStart": "Landing pages that",
-    "titleHighlight": "turn visitors",
-    "titleEnd": "into real customers.",
-    "subtitle": "Microsites, integrations and automation · ready in up to 5 business days"
+    "alt": "Plivaro: landing pages and systems built for you to grow your business",
+    "titleStart": "Landing pages and systems",
+    "titleHighlight": "built for you",
+    "titleEnd": "to grow your business.",
+    "subtitle": "Microsites, web systems, integrations and automation"
   },
   "Privacy": {
     "metaTitle": "Privacy and Cookie Policy",

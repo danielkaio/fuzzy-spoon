@@ -1,5 +1,6 @@
 import type { LucideIcon } from "lucide-react";
 import {
+  AppWindow,
   ChartLine,
   Flame,
   LayoutTemplate,
@@ -51,6 +52,7 @@ export const footerLinks = [
 
 export type ServiceKey =
   | "landingPage"
+  | "systems"
   | "hotsite"
   | "apis"
   | "proposal"
@@ -70,6 +72,7 @@ export type Service = {
  */
 export const services: Service[] = [
   { key: "landingPage", slug: "landing-page", icon: LayoutTemplate },
+  { key: "systems", slug: "desenvolvimento-de-sistemas", icon: AppWindow },
   { key: "hotsite", slug: "hotsite", icon: Flame },
   { key: "apis", slug: "integracao-apis", icon: Plug },
   { key: "proposal", slug: "envio-de-proposta", icon: MailCheck },

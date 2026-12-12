@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "Plivaro | Landing Pages e Sites Profissionais",
-    "description": "Criamos landing pages e hotsites de alta conversão com integração de APIs e automações. Solicite sua proposta grátis.",
+    "title": "Plivaro | Landing Pages e Sistemas Web sob Medida",
+    "description": "Criamos landing pages de alta conversão e sistemas web sob medida, com integração de APIs e automações. Solicite sua proposta grátis.",
     "ogLocale": "pt_BR"
   },
   "Layout": {
@@ -34,18 +34,18 @@
     "backToSite": "Voltar ao site"
   },
   "Hero": {
-    "title": "Landing pages que <br></br><highlight>convertem visitantes</highlight><br></br> em clientes reais.",
-    "subtitle": "Criamos landing pages e hotsites que mandam o lead para o seu CRM, recebem pagamentos e enviam a proposta por e-mail sozinhos.",
+    "title": "Landing pages e sistemas <br></br><highlight>sob medida</highlight><br></br> para o seu negócio crescer.",
+    "subtitle": "Criamos landing pages que convertem visitantes em clientes e sistemas web que organizam a sua operação: painéis, áreas do cliente e automações ligadas ao seu CRM, pagamentos e e-mail.",
     "ctaPrimary": "Solicitar proposta grátis",
     "ctaSecondary": "Ver como funciona",
     "guarantees": {
       "contract": "Sem contrato longo",
-      "delivery": "Entrega em 5 dias",
+      "delivery": "Landing page em 5 dias",
       "support": "Suporte incluso"
     }
   },
   "Services": {
-    "title": "Da primeira tela ao lead no seu CRM",
+    "title": "Da primeira tela ao sistema que roda o seu negócio",
     "description": "Fazemos o design, o código, as integrações e a hospedagem, então você não precisa coordenar vários fornecedores.",
     "learnMore": "Saiba mais",
     "learnMoreAria": "Saiba mais sobre {service}",
@@ -54,6 +54,11 @@
         "title": "Landing page",
         "description": "Página de vendas com um único objetivo, texto pensado para o seu público e carregamento rápido no celular.",
         "features": ["Responsivo (mobile first)", "SEO on-page", "Pixel de rastreamento"]
+      },
+      "systems": {
+        "title": "Sistemas sob medida",
+        "description": "Sistemas web feitos para o seu processo: painel administrativo, área do cliente, agendamentos, cadastros e relatórios.",
+        "features": ["Painel com login", "Banco de dados", "Relatórios e permissões"]
       },
       "hotsite": {
         "title": "Hotsite",
@@ -105,7 +110,7 @@
       },
       "launch": {
         "title": "Publicação & suporte",
-        "description": "Sua página vai ao ar. Suporte técnico incluso por 30 dias após a entrega."
+        "description": "Seu projeto vai ao ar. Suporte técnico incluso por 30 dias após a entrega."
       }
     }
   },
@@ -155,12 +160,12 @@
     },
     "message": {
       "label": "Conte brevemente sobre seu projeto",
-      "placeholder": "Ex.: Quero uma landing page para meu curso online com integração de pagamento..."
+      "placeholder": "Ex.: Quero uma landing page para meu curso online ou um sistema para controlar pedidos e clientes..."
     },
     "plans": {
       "starter": "Starter: landing page (a partir de R$ 497)",
       "pro": "Pro: hotsite e integrações (a partir de R$ 997)",
-      "enterprise": "Enterprise: projeto sob medida",
+      "enterprise": "Enterprise: sistema web ou projeto sob medida",
       "undecided": "Ainda não sei, quero uma indicação"
     },
     "honeypot": "Não preencha este campo",
@@ -236,6 +241,39 @@
           { "question": "Quanto custa uma landing page?", "answer": "O plano Starter começa em R$ 497. O valor final depende do número de seções, do conteúdo e das integrações; você recebe a proposta detalhada em até 2 horas." },
           { "question": "Preciso enviar os textos e as imagens?", "answer": "Não necessariamente. Podemos escrever a copy a partir do briefing e usar imagens de bancos licenciados. Se você já tiver material, melhor ainda." },
           { "question": "Posso pedir alterações depois de pronta?", "answer": "Sim. As revisões são ilimitadas até você aprovar o lançamento, e o suporte técnico continua por 30 dias após a entrega." }
+        ]
+      },
+      "systems": {
+        "metaTitle": "Desenvolvimento de sistemas web sob medida",
+        "metaDescription": "Sistemas web sob medida: painel administrativo, área do cliente, agendamentos, cadastros, relatórios e integrações com os seus sistemas. Solicite sua proposta grátis.",
+        "headline": "Sistemas web feitos para o <highlight>seu processo</highlight>",
+        "intro": "Quando planilhas, mensagens soltas e ferramentas genéricas já não dão conta, criamos um sistema web do jeito que a sua empresa trabalha. Você e sua equipe acessam pelo navegador, no computador ou no celular.",
+        "included": [
+          "Levantamento do processo e das regras do negócio",
+          "Painel administrativo com login e permissões por perfil",
+          "Cadastros, buscas e filtros sob medida",
+          "Banco de dados com backup automático",
+          "Relatórios e indicadores em tempo real",
+          "Área do cliente ou portal para parceiros (opcional)",
+          "Integração com CRM, ERP, pagamentos e WhatsApp",
+          "Hospedagem, monitoramento e documentação de uso"
+        ],
+        "benefits": [
+          { "title": "Processo no seu jeito", "text": "O sistema segue as regras da sua empresa, em vez de você adaptar o trabalho a uma ferramenta pronta." },
+          { "title": "Tudo em um só lugar", "text": "Clientes, pedidos, agenda e indicadores ficam reunidos, sem informação espalhada em planilhas e conversas." },
+          { "title": "Cresce com você", "text": "Começamos pelo essencial e adicionamos módulos conforme o negócio pede, sem precisar refazer do zero." }
+        ],
+        "idealFor": [
+          "Empresas que controlam a operação em planilhas",
+          "Agendamentos, reservas e gestão de pedidos",
+          "Portais de clientes, alunos ou parceiros",
+          "Ferramentas internas e painéis de gestão"
+        ],
+        "faq": [
+          { "question": "Quanto tempo leva para desenvolver um sistema?", "answer": "Depende do escopo. Uma primeira versão com as funções essenciais costuma levar de 3 a 8 semanas. O cronograma por etapa vem na proposta." },
+          { "question": "Quanto custa um sistema sob medida?", "answer": "O valor depende das telas, regras e integrações. Depois do briefing você recebe uma proposta com escopo, prazo e preço fechados, sem surpresas." },
+          { "question": "O sistema fica no meu nome?", "answer": "Sim. O código, o banco de dados e o domínio são seus. Entregamos a documentação para que qualquer equipe possa dar continuidade." },
+          { "question": "E depois da entrega, quem mantém?", "answer": "O suporte técnico está incluso por 30 dias. Depois disso, oferecemos planos de manutenção e evolução para novas funcionalidades." }
         ]
       },
       "hotsite": {
@@ -410,12 +448,13 @@
     "message": "Olá! Vim pelo site da Plivaro e gostaria de uma proposta."
   },
   "Footer": {
-    "about": "Landing pages e hotsites com integração de APIs e automações, prontos em até 5 dias úteis.",
+    "about": "Landing pages, hotsites e sistemas web sob medida, com integração de APIs e automações.",
     "navTitle": "Navegação",
     "servicesTitle": "Serviços",
     "contactTitle": "Contato",
     "services": {
       "landingPage": "Landing page",
+      "systems": "Sistemas sob medida",
       "hotsite": "Hotsite de evento",
       "apis": "Integração com APIs",
       "proposal": "Envio de proposta",
@@ -427,11 +466,11 @@
     "cookies": "Política de Cookies"
   },
   "OpenGraph": {
-    "alt": "Plivaro: landing pages que convertem visitantes em clientes reais",
-    "titleStart": "Landing pages que",
-    "titleHighlight": "convertem visitantes",
-    "titleEnd": "em clientes reais.",
-    "subtitle": "Hotsites, integrações e automações · prontos em até 5 dias úteis"
+    "alt": "Plivaro: landing pages e sistemas sob medida para o seu negócio crescer",
+    "titleStart": "Landing pages e sistemas",
+    "titleHighlight": "sob medida",
+    "titleEnd": "para o seu negócio crescer.",
+    "subtitle": "Hotsites, sistemas web, integrações e automações"
   },
   "Privacy": {
     "metaTitle": "Política de Privacidade e Cookies",
