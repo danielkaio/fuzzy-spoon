@@ -445,7 +445,8 @@
   },
   "WhatsApp": {
     "label": "Falar no WhatsApp (abre em nova aba)",
-    "message": "Olá! Vim pelo site da Plivaro e gostaria de uma proposta."
+    "message": "Olá! Quero mais informações sobre os serviços da Plivaro.",
+    "serviceMessage": "Olá! Quero mais informações sobre o serviço \"{service}\" da Plivaro."
   },
   "Footer": {
     "about": "Landing pages, hotsites e sistemas web sob medida, com integração de APIs e automações.",

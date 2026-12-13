@@ -7,7 +7,7 @@ import { getMessages, getTranslations } from "next-intl/server";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { alternates } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { SITE_URL, site } from "@/lib/site";
+import { SITE_URL, services, site } from "@/lib/site";
 import "../globals.css";
 
 // Fonte variável com o eixo de largura: títulos usam a versão expandida
@@ -66,6 +66,14 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   const t = await getTranslations("Layout");
+  const tWhatsApp = await getTranslations("WhatsApp");
+  const tServices = await getTranslations("Services");
+  const whatsAppServiceMessages = Object.fromEntries(
+    services.map((s) => [
+      s.slug,
+      tWhatsApp("serviceMessage", { service: tServices(`items.${s.key}.title`) }),
+    ]),
+  );
   const messages = await getMessages();
 
   return (
@@ -88,9 +96,14 @@ export default async function LocaleLayout({
           }}
         >
           {children}
-        </NextIntlClientProvider>
 
-        <WhatsAppButton />
+          {/* Dentro do provider: o botão lê a rota com o usePathname do next-intl. */}
+          <WhatsAppButton
+            label={tWhatsApp("label")}
+            message={tWhatsApp("message")}
+            serviceMessages={whatsAppServiceMessages}
+          />
+        </NextIntlClientProvider>
 
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`}

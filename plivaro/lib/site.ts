@@ -28,6 +28,11 @@ export const site = {
   whatsapp:"5511984770804" ,   
   gaId: "G-4LMB7WFWT4",
   googleAdsId: "AW-18552737645",
+  /**
+   * Rótulo da conversão "Clique no WhatsApp" criada no Google Ads (a parte
+   * depois da barra em "AW-.../rótulo"). Vazio, só o evento do GA4 é enviado.
+   */
+  googleAdsWhatsAppLabel: "",
   adsenseClient: "ca-pub-8360693037438432",
 };
 

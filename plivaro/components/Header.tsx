@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { LocaleSwitcher } from "./LocaleSwitcher";
+import { SectionLink } from "./SectionLink";
 import { Logo } from "./Logo";
 import { navLinks } from "@/lib/site";
 
@@ -50,23 +51,23 @@ export function Header({ variant = "home" }: Readonly<HeaderProps>) {
               <ul className="flex gap-7">
                 {navLinks.map((link) => (
                   <li key={link.href}>
-                    <Link
+                    <SectionLink
                       href={link.href}
                       className="text-sm font-medium text-white/75 transition-colors hover:text-white"
                     >
                       {tNav(link.key)}
-                    </Link>
+                    </SectionLink>
                   </li>
                 ))}
               </ul>
             </nav>
             <LocaleSwitcher />
-            <Link
+            <SectionLink
               href="/#proposta"
               className="hidden rounded-xl bg-mark px-5 py-2 text-sm font-semibold text-ink transition-colors hover:bg-mark-dark sm:inline-flex"
             >
               {t("cta")}
-            </Link>
+            </SectionLink>
             <button
               type="button"
               className="grid size-10 place-items-center rounded-lg text-white hover:bg-white/10 lg:hidden"
@@ -100,23 +101,23 @@ export function Header({ variant = "home" }: Readonly<HeaderProps>) {
           <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4 sm:px-6">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <Link
+                <SectionLink
                   href={link.href}
                   onClick={() => setOpen(false)}
                   className="block rounded-lg px-3 py-3 font-medium text-white/85 hover:bg-white/5 hover:text-white"
                 >
                   {tNav(link.key)}
-                </Link>
+                </SectionLink>
               </li>
             ))}
             <li className="pt-2 sm:hidden">
-              <Link
+              <SectionLink
                 href="/#proposta"
                 onClick={() => setOpen(false)}
                 className="flex justify-center rounded-xl bg-mark px-5 py-3 font-semibold text-ink"
               >
                 {t("cta")}
-              </Link>
+              </SectionLink>
             </li>
           </ul>
         </nav>

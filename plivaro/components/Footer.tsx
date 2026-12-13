@@ -2,6 +2,7 @@ import { Clock, Mail, MapPin } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "./Logo";
+import { SectionLink } from "./SectionLink";
 import { footerLinks, serviceHref, services, site } from "@/lib/site";
 
 export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
@@ -23,9 +24,9 @@ export function Footer({ compact = false }: Readonly<{ compact?: boolean }>) {
           <FooterCol title={t("navTitle")}>
             {footerLinks.map((l) => (
               <li key={l.href}>
-                <Link href={l.href} className="footer-link py-1">
+                <SectionLink href={l.href} className="footer-link py-1">
                   {tNav(l.key)}
-                </Link>
+                </SectionLink>
               </li>
             ))}
           </FooterCol>
